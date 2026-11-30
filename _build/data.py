@@ -209,3 +209,5 @@ P.update({"B0FXGCK77F":"Qatiby 18 inch blue gray ceramic table lamp","B09BDGBV43
  "B07M5X6X3F":"Muso Wood acacia salad servers",
  "B0DQ82R8TL":"47 inch fluted console table with drawers","B0FWRRTYPT":"24 inch gold round wall mirror","B0GSW26S7M":"13.5 inch small ceramic table lamp",
  "B0FN8BCG3R":"Real touch cedar garland, 6 ft","B0GK6KC6YF":"Rectangular water hyacinth basket"})
+# 2026-11-30 daily pin run
+P.update({"B07R65ZJMR":"SEOL 36 in 6-light iron candle chandelier, matte black","B08NWV85V2":"ArtbyHannah black wood gallery frame set, 10 pack"})

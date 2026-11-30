@@ -909,3 +909,28 @@ _dp("holmes-linen-shade-sconce", "Living Room", "Wall Sconces", "Pottery Barn Ho
   ["Antique brass finish is darker than Pottery Barn's","Hardwired, so plan on an electrician","Smaller number of reviews so far"],
   ["Flank a mirror or a piece of art with a pair at eye level.","Center each sconce about 60 to 66 inches from the floor.","Pick a warm, dimmable bulb for evening light."],
   [("Is there a dupe for the Pottery Barn Holmes sconce?","This antique brass linen shade sconce set has a similar curved arm and linen shade."),("Do the Amazon sconces plug in?","No. Like the Holmes, they are hardwired."),("How many come in the set?","Two.")])
+
+# 2026-11-30 daily pin run (Monday Room Recreations). PB prices checked on potterybarn.com 2026-11-30; Amazon listings live and in stock 2026-11-30.
+_dp("lucca-iron-chandelier", "Dining & Kitchen", "Chandeliers", "Pottery Barn Lucca Iron Chandelier (38 to 50 in)", "$799 to $999",
+  "B07R65ZJMR", "61pnvpsJPgL", "SEOL 36 inch Classic 6-Light Candelabra Iron Chandelier, Matte Black",
+  "Pottery Barn Lucca Chandelier Dupe on Amazon",
+  "Product photo of a wide matte black iron chandelier with six low curved arms, candle sleeves, round drip cups and a thin center rod on a chain",
+  "A great Amazon look for less for the Pottery Barn Lucca Iron Chandelier is the SEOL 36 inch six-light iron candelabra chandelier. It has the same thin center rod, six low curved arms with round drip cups and candle sleeves, and a wide, airy shape that works over a dining table.",
+  [("Shape","Wide, single tier of curved arms","Wide, single tier of curved arms"),("Lights","6 candle sockets (38 inch size)","6 candle sockets, E12"),("Material","Iron","Iron"),("Finish","Bronze or brass","Matte black"),("Size","38 or 50 inches wide","36 inches wide, 16 inches tall")],
+  ["Thin center rod with low, gently curved arms","Round drip cups and slim candle sleeves","Wide, open silhouette that does not block the view across the table"],
+  ["Matte black only, while the Lucca comes in bronze or brass","36 inches wide, a little narrower than the 38 inch Lucca","Hardwired and needs assembly, and bulbs are not included"],
+  ["Hang it so the bottom sits about 30 to 36 inches above the tabletop.","Choose a chandelier about half to two thirds the width of your table.","Use warm 2700K flame-tip bulbs on a dimmer for a soft candlelit glow."],
+  [("Is there a dupe for the Pottery Barn Lucca chandelier?","The SEOL 36 inch six-light iron chandelier has the same thin rod, low curved arms and candle sockets."),("What size table does a 36 inch chandelier fit?","It suits a table about 60 to 84 inches long or a round table 48 inches and up."),("Does it come with bulbs?","No. It takes six E12 candelabra bulbs, sold separately.")])
+
+_dp("wood-gallery-frame-set-10", "Living Room", "Art & Frames", "Pottery Barn 10-Piece Wood Gallery Frame Set", "$651 (regular price)",
+  "B08NWV85V2", "61pz6rQ9+4L", "ArtbyHannah Black Wood Gallery Wall Frame Set, 10 Pack, Assorted Sizes with Mats",
+  "Pottery Barn Gallery Frame Set Dupe on Amazon",
+  "Product photo of ten black wood picture frames in mixed sizes with white mats arranged as a gallery wall",
+  "A great Amazon look for less for the Pottery Barn 10-Piece Wood Gallery Frame Set is the ArtbyHannah black wood gallery wall set. It is also 10 black frames in mixed sizes with white mats, so you can build a full gallery wall in one order.",
+  [("Pieces","10 frames","10 frames"),("Material","Wood","Wood"),("Finish","Black, gray, white or natural","Black"),("Mats","Two mat options per frame","White mats included"),("Sizes","Mixed","Two 16x16, two 12x16, two 24x6.8 and four 8x10")],
+  ["Ten black wood frames in one box","Crisp white mats that make simple prints look gallery-ready","Mixed sizes that are planned to hang together"],
+  ["Black only, with no gray, white or natural wood options","Thinner frame profile than Pottery Barn's","Two of the frames are long panoramic frames, so plan your layout around them"],
+  ["Lay the frames out on the floor or tape paper templates to the wall before you hang anything.","Keep 2 to 3 inches between frames so the wall reads as one piece.","Center the whole group about 8 to 10 inches above a sofa or console."],
+  [("Is there a dupe for the Pottery Barn gallery frame set?","The ArtbyHannah 10 pack has the same idea: ten black wood frames in mixed sizes with white mats."),("What sizes come in the Amazon set?","Two 16x16, two 12x16, two 24x6.8 and four 8x10 frames, with mats for smaller photos."),("How high should a gallery wall hang?","Keep the center of the group around 57 to 60 inches from the floor, or 8 to 10 inches above furniture.")])
+for _d in DUPES:
+    _d["cs"] = [(_d["cat"], _d["sub"])] + DUPE_ALSO.get(_d["slug"], [])

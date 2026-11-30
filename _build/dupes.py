@@ -186,16 +186,16 @@ DUPES = [
       faq=[("What is a dupe for the Pottery Barn Monty cane chair?","The Christopher Knight Home cane back dining chairs have a similar woven cane back and padded seat, sold as a set of 2."),("Is cane durable for dining chairs?","Yes for everyday sitting. Avoid leaning hard on the back panel and dust it with a soft brush."),("How do I clean a cane chair?","Vacuum with a brush attachment, then wipe with a barely damp cloth and let it dry fully.")],
       also=[], room=None),
     dict(slug="pottery-barn-glass-pumpkin-cloche-dupe", cat="Tabletop", pb="Pottery Barn Glass Pumpkin Cloche With Wood Pedestal",
-      pb_price="$89", checked="November 2026", asin="B0H83SRTSL",
-      amazon="Lallisa Glass Pumpkin Dome Cake Stands with Wood Base, Set of 2",
+      pb_price="$89", checked="November 2026", asin="B0GW9RP5Z8",
+      amazon="MyGift Pumpkin Glass Cloche with 9.5-Inch Pine Wood Base",
       title="Pottery Barn Glass Pumpkin Cloche Dupe on Amazon", img="dupe-glass-pumpkin-cloche",
       alt="Clear glass pumpkin shaped dome over a wood base filled with decorated fall cookies on a wood table beside hydrangeas and a candle",
-      answer="A great Amazon look for less for the Pottery Barn Glass Pumpkin Cloche is the Lallisa glass pumpkin dome cake stand. It has a ribbed clear glass pumpkin dome with a curled stem on a round wood base, and it comes as a set of 2.",
-      rows=[("Dome","Ribbed glass pumpkin","Ribbed glass pumpkin"),("Stem","Curled glass stem","Curled glass stem"),("Base","Wood pedestal","Round wood base, about 9.5 inches"),("Quantity","1","Set of 2"),("Price","$89","Check today's price")],
+      answer="A great Amazon look for less for the Pottery Barn Glass Pumpkin Cloche is the MyGift pumpkin glass cloche. It has a ribbed clear glass pumpkin dome with a curled stem on a round 9.5 inch pine wood base.",
+      rows=[("Dome","Ribbed glass pumpkin","Ribbed glass pumpkin"),("Stem","Curled glass stem","Curled glass stem"),("Base","Wood pedestal","Round pine wood base, 9.5 inches"),("Quantity","1","1"),("Price","$89","Check today's price")],
       same=["Clear ribbed pumpkin dome","Curled glass stem handle","Warm wood base"],
-      diff=["Comes as a set of 2","Flat round base instead of a raised pedestal","Slightly smaller base"],
-      tips=["Fill it with decorated cookies, mini pies or a cheese board.","Use one on the table and one on the kitchen island.","Swap in moss and mini pumpkins after Thanksgiving."],
-      faq=[("What is a dupe for the Pottery Barn glass pumpkin cloche?","The Lallisa glass pumpkin dome cake stand has a ribbed glass pumpkin dome and a round wood base, sold as a set of 2."),("Can I use it for food?","Yes. It is made for cakes, cookies and pastries; wash the glass dome by hand."),("What else can go under a cloche?","Cheese, a candle, mini pumpkins or a small fall vignette.")],
+      diff=["Dome is about 8.7 inches across and 7.2 inches tall","Flat round base instead of a raised pedestal","Slightly smaller base"],
+      tips=["Fill it with decorated cookies, mini pies or a cheese board.","Set it on a cake stand or stack of books for extra height.","Swap in moss and mini pumpkins after Thanksgiving."],
+      faq=[("What is a dupe for the Pottery Barn glass pumpkin cloche?","The MyGift pumpkin glass cloche has a ribbed glass pumpkin dome and a round pine wood base."),("Can I use it for food?","Yes. It is made for cakes, cookies and pastries; wash the glass dome by hand."),("What else can go under a cloche?","Cheese, a candle, mini pumpkins or a small fall vignette.")],
       also=[], room=None),
     dict(slug="pottery-barn-bedford-harvest-platter-dupe", cat="Tabletop", pb="Pottery Barn Bedford Harvest Stoneware Serving Platter",
       pb_price="$99.50", checked="November 2026", asin="B0D9L1HRY8",
@@ -246,7 +246,7 @@ DUPES = [
       faq=[("What is a dupe for the Pottery Barn Washington Spruce tree?","The Goplus 8 ft pre-lit aspen tree has a similar full, natural shape with warm white lights and two-tone tips."),("How tall a tree do I need?","Leave about 6 to 12 inches between the top of the tree and the ceiling, plus room for a topper."),("How do I make an artificial tree look real?","Fluff every tip, tuck lights deep along the branches and add a few real cedar sprigs or a pine-scented candle nearby.")],
       also=[], groups=[
         ("The tree", ["B0HHN5J6SR"]),
-        ("Around the tree", ["B0DCMFJJ7D", "B002MV54B0", "B0CN8ZL7JS"]),
+        ("Around the tree", ["B0FHWL1F8L", "B002MV54B0", "B0CN8ZL7JS"]),
         ("Ornaments", ["B0GWZ2R6YN", "B0DCMN576S", "B09BFJ286Y", "B0DJ55WG8F"]),
         ("Bows, ribbon and gift wrap", ["B0FP1CFZTK", "B0CJDQP8CT", "B0H7CFDNBS"])],
       room=None),
@@ -342,14 +342,14 @@ DUPES = [
       faq=[("Is there a dupe for the Pottery Barn Classic Velvet Tree Skirt?","This 48 inch red velvet tree skirt has a similar plush velvet look."),("What size tree skirt do I need?","Pick one wider than the lowest branches, about 48 inches for most 7 to 8 ft trees."),("How do you keep a velvet skirt from wrinkling?","Steam it on low from a distance before placing it.")],
       also=["B0H6P97KM1"], room=None),
     dict(slug="pottery-barn-handwoven-vine-tree-collar-dupe", cat="Christmas", pb="Pottery Barn Handwoven Vine Tree Collar",
-      pb_price="$149", checked="November 2026", asin="B0DCMFJJ7D",
+      pb_price="$149", checked="November 2026", asin="B0FHWL1F8L",
       amazon="28 Inch Woven Rattan Christmas Tree Collar",
       title="Pottery Barn Handwoven Vine Tree Collar Dupe on Amazon", img="tree-base-styling",
       alt="Christmas tree base hidden by a large woven collar, with gifts wrapped in kraft paper and burgundy and green velvet ribbon",
       answer="A great Amazon look for less for the Pottery Barn Handwoven Vine Tree Collar is this 28 inch braided water hyacinth tree collar. It hides the stand with the same natural, handwoven texture and gives the tree a finished base without a skirt.",
       rows=[("Material","Handwoven vine","Braided water hyacinth on a metal frame"),("Size","See Pottery Barn","28 inches"),("Style","Natural woven collar","Natural woven collar"),("Use","Hides the stand","Hides the stand"),("Price","$149","Check today's price")],
       same=["Natural woven texture instead of fabric","Hides the tree stand cleanly","Works with cream, gold, plaid and neutral trees"],
-      diff=["Water hyacinth rather than vine","Comes in 5 pieces with a cord cut-out; 28 inches may not fit very wide stands","Assemble and check the fit before decorating"],
+      diff=["Water hyacinth rather than vine","Hooks together around the stand and has a cord cut-out; fits 9 to 27 inch stands","Assemble and check the fit before decorating"],
       tips=["Set the collar in place before you add gifts.","Fill the collar with a few wrapped boxes for a layered look.","Pair with velvet ribbon in warm tones."],
       faq=[("Is there a dupe for the Pottery Barn Handwoven Vine Tree Collar?","This 28 inch braided water hyacinth tree collar has a similar natural woven look."),("Will a collar fit my stand?","Measure the stand width first and leave a few inches of room."),("Can you use a collar and a skirt?","You can, but most people choose one so the base stays tidy.")],
       also=[], room=None),
@@ -441,7 +441,7 @@ DUPE_CATS = {
 }
 
 # ---- Per-product Christmas dupes: one tile per item, product photo as cover (Clare, 2026-11-16) ----
-IMGID = {"B0GZ5LFN4M":"61Ck+c2jCFL","B0GRNM5P7K":"81XMquCaTDL","B0H5QX71X8":"81ijq0rxUCL","B0CH9Z8DXC":"81dYNgRhUeL","B0HBC6NN18":"81n0PJ1PXwL","B00DPYCM4A":"91SN7imc1NL","B0HBC2BM37":"81GC2RbQi3L","B0CH9WLJLQ":"811RCNjO36L","B0H1H5XMCM":"81gHK45DPOL","B0H97XDCTN":"91U6rQ70CgL","B0CH6LK53Y":"51sQKjgVMxL","B0725FZMLQ":"A1wLw87y6tL","B08JPS1LK8":"81xXG37oFXL","B0HGR6ZR73":"71M4D7gWuLL","B0HH8Y296B":"815eBfPtJNL","B0H98Z2R1J":"81t5fzekaYL","B0B6G99NZV":"81TU-8XgfRL","B0CF8M84YY":"813LRnrVysL","B0DM11F5CT":"81Qllqn2V2L","B0H5B23V5R":"81R8kXBKwrL","B0HKS5M5MP":"81oO3SDdClL","B07HNJLRGJ":"71dfRSF4uaL","B0H73JDXHS":"81JDNGhXxoL","B0FHJ2XM6K":"81z7jXkNGNL","B0B6P231V9":"61AcYRwxKRL","B09F2Z6PLX":"91O+b6rHvtL","B0F7R3NH3S":"610iPHhGloL","B0HFMZQ7J8":"81M7DkMNHDL","B09337KL6W":"91AATLG9vtL","B0H9RWQ9WK":"91Cr39vWOoL","B07W554ZNB":"51GxOUu2WbL","B0HGF94N1P":"81XepT8BBkL","B0DSW7XDT9":"71jCemanvNL","B0CD2367SW":"71USLJA07VL","B0DDXGC2CP":"71YZE9rE0IL","B0DCMFJJ7D":"91ST68IDQzL","B0HHN5J6SR":"71l7tPUJgsL","B0FBL5S26Z":"91eYN8MyrrL","B0H6W2G9SL":"71-Wnmd6ROL","B0C2H7XJZ9":"81BNkumhRwL"}
+IMGID = {"B0GZ5LFN4M":"61Ck+c2jCFL","B0GRNM5P7K":"81XMquCaTDL","B0H5QX71X8":"81ijq0rxUCL","B0CH9Z8DXC":"81dYNgRhUeL","B0HBC6NN18":"81n0PJ1PXwL","B00DPYCM4A":"91SN7imc1NL","B0HBC2BM37":"81GC2RbQi3L","B0CH9WLJLQ":"811RCNjO36L","B0H1H5XMCM":"81gHK45DPOL","B0H97XDCTN":"91U6rQ70CgL","B0CH6LK53Y":"51sQKjgVMxL","B0725FZMLQ":"A1wLw87y6tL","B08JPS1LK8":"81xXG37oFXL","B0HGR6ZR73":"71M4D7gWuLL","B0HH8Y296B":"815eBfPtJNL","B0H98Z2R1J":"81t5fzekaYL","B0B6G99NZV":"81TU-8XgfRL","B0CF8M84YY":"813LRnrVysL","B0DM11F5CT":"81Qllqn2V2L","B0H5B23V5R":"81R8kXBKwrL","B0HKS5M5MP":"81oO3SDdClL","B07HNJLRGJ":"71dfRSF4uaL","B0H73JDXHS":"81JDNGhXxoL","B0FHJ2XM6K":"81z7jXkNGNL","B0B6P231V9":"61AcYRwxKRL","B09F2Z6PLX":"91O+b6rHvtL","B0F7R3NH3S":"610iPHhGloL","B0HFMZQ7J8":"81M7DkMNHDL","B09337KL6W":"91AATLG9vtL","B0H9RWQ9WK":"91Cr39vWOoL","B07W554ZNB":"51GxOUu2WbL","B0HGF94N1P":"81XepT8BBkL","B0DSW7XDT9":"71jCemanvNL","B0CD2367SW":"71USLJA07VL","B0DDXGC2CP":"71YZE9rE0IL","B0DCMFJJ7D":"91ST68IDQzL","B0FHWL1F8L":"71HRA4zW4SL","B0HHN5J6SR":"71l7tPUJgsL","B0FBL5S26Z":"91eYN8MyrrL","B0H6W2G9SL":"71-Wnmd6ROL","B0C2H7XJZ9":"81BNkumhRwL"}
 
 def _mk(stem, sub, pb, pbp, asin, amazon, what, rows, same, diff, tip):
     title = f"{pb} Dupe on Amazon"

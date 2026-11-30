@@ -68,7 +68,7 @@ XMAS_LIST="https://www.amazon.com/shop/thecareermo0c/list/C1TJ6GQOJRLL?tag="+TAG
 TG_LIST="https://www.amazon.com/shop/thecareermo0c/list/1V3PYPXNW7SDO?tag="+TAG
 P.update({
  "B0HGF94N1P":"Cedar garland, 9 ft","B0GRNM5P7K":"Pure linen table runner, 18 x 90","B0CH9Z8DXC":"Ceramic Christmas tree dinner plates","B0H8DMZC1D":"Christmas tree dinnerware set","B0HGR6ZR73":"Nutcracker soldier salt and pepper","B0H97XDCTN":"Cotton cloth napkins, set of 4","B081CS1RGG":"Christmas paper napkins","B0CH6LK53Y":"Cordless table lamps","B0H5QX71X8":"Vintage beaded charger plates","B0GZ5LFN4M":"Crystal goblets, set of 2","B08LR4GFMX":"Ruby red cut wine glasses",
- "B0HK7DWHK5":"Green plaid tablecloth, 60 x 84","B0HK76T5C9":"Green plaid napkins, set of 4","B0H1PTKC7M":"Vintage turkey plates, 32 pieces","B0H83SRTSL":"Glass pumpkin dome cake stands, set of 2","B007A2ZBZU":"Gold cutlery set","B0DVGT378N":"Gold hand-forged taper holder","B0D47Q2ZWW":"Fluted LED taper candles","B0DH5Y5SVJ":"White stoneware turkey jar",
+ "B0HK7DWHK5":"Green plaid tablecloth, 60 x 84","B0HK76T5C9":"Green plaid napkins, set of 4","B0H1PTKC7M":"Vintage turkey plates, 32 pieces","B0H83SRTSL":"Glass pumpkin dome cake stands, set of 2","B0GW9RP5Z8":"Pumpkin glass cloche with pine wood base","B007A2ZBZU":"Gold cutlery set","B0DVGT378N":"Gold hand-forged taper holder","B0D47Q2ZWW":"Fluted LED taper candles","B0DH5Y5SVJ":"White stoneware turkey jar",
  "B0H836ZTQN":"Haunted house table runner, 13 x 72",
  "B0725FZMLQ":"Holly wreath Christmas pillow","B07M9ZL1WF":"Safavieh Gwendolen poinsettia pillow","B0F2JNT1BV":"Loloi x Jeremiah Brent Leroy brown pillow","B0DDVH9TDC":"Loloi dark olive pillow","B0HBC6NN18":"White Stewart plaid faux fur pillow cover","B0HBC2BM37":"Red Stewart plaid faux fur pillow cover",
 })
@@ -79,7 +79,7 @@ HAL_LIST="https://www.amazon.com/shop/thecareermo0c/list/3FMC6YQXBG4FY?tag="+TAG
 HROOMS=[
  ("christmas-tablescape","The Classic Christmas Tablescape","christmas","Cedar garland down a linen runner, Christmas tree plates, beaded chargers and ruby glassware.","cdn:a460a3e3-1e90-4df1-933e-c47d95b5862c/47d09-7de8-419d-8867-305059399._AC_._SX1200_SCLZZZZZZZ_.png",["B0HGF94N1P","B0GRNM5P7K","B0CH9Z8DXC","B0H8DMZC1D","B0H5QX71X8","B0GZ5LFN4M","B08LR4GFMX","B0HGR6ZR73","B0H97XDCTN","B0CH6LK53Y","B081CS1RGG"],None,PHOTO+"b2f2eae7-de3a-4576-bd71-03ac34d41b8f?tag="+TAG),
  ("christmas-pillows","The Pottery Barn Inspired Holiday Pillow Stack","christmas","A holly wreath, a red poinsettia and classic tartan plaid. Timeless holiday pillows for less.","img:christmas-pillows",["B0725FZMLQ","B0F2JNT1BV","B07M9ZL1WF","B0HBC6NN18","B0HBC2BM37","B00DPYCM4A","B0HH8Y296B","B0DDVH9TDC"],None,PHOTO+"84822e53-cfdd-45fd-9936-fb708a59f6ca?tag="+TAG),
- ("thanksgiving-turkey-table","The Vintage Turkey Thanksgiving Table","thanksgiving","Green plaid linens, vintage turkey plates, a glass pumpkin dome and amber glasses.","img:thanksgiving-turkey-table",["B0HK7DWHK5","B0HK76T5C9","B0H1PTKC7M","B0DGD15VMG","B0H83SRTSL","B0FC2CC8HM","B0DH5Y5SVJ","B0DRDNV7HX","B0DZ2N1MHZ","B0DVGT378N","B007A2ZBZU"],None,TG_LIST),
+ ("thanksgiving-turkey-table","The Vintage Turkey Thanksgiving Table","thanksgiving","Green plaid linens, vintage turkey plates, a glass pumpkin dome and amber glasses.","img:thanksgiving-turkey-table",["B0HK7DWHK5","B0HK76T5C9","B0H1PTKC7M","B0DGD15VMG","B0GW9RP5Z8","B0FC2CC8HM","B0DH5Y5SVJ","B0DRDNV7HX","B0DZ2N1MHZ","B0DVGT378N","B007A2ZBZU"],None,TG_LIST),
  ("harvest-farmhouse-table","The Harvest Farmhouse Table","thanksgiving","An oak sideboard, glass globe pendants and fall branches. Ready for a crowd.","room:9",None,9,None),
  ("fall-living-room","The Fall Living Room","thanksgiving","Paneled walls, gold frames and warm fall pillows. Cozy from October through Thanksgiving.","room:11",None,11,None),
  ("haunted-manor-table","The Haunted Manor Halloween Table","halloween","A haunted house runner, black taper candles and moody dinnerware for a chic Halloween table.","img:halloween-haunted-manor",["B0H836ZTQN"],None,HAL_LIST),
@@ -92,10 +92,10 @@ P.update({"B0H5B23V5R":"Giant velvet tartan plaid bow tree topper","B0H73JDXHS":
  "B0H8X1K7WB":"Vintage tartan Christmas stockings, 4 pack","B08JPS1LK8":"Red tartan plaid pillow covers, 18 x 18"})
 HROOMS.insert(0, ("tartan-plaid-christmas-tree","The Tartan Plaid Christmas Tree","christmas","A giant velvet plaid bow topper, tartan ornaments, red velvet bows, a ruffled plaid tree skirt and needlepoint stockings.","cdn:543f27ed-774e-4d38-9f25-fe72feb226a3/cbc7a-eee7-48a0-8910-4fbcb9a37._AC_._SX1200_SCLZZZZZZZ_.png",["B0H5B23V5R","B0H73JDXHS","B0H99B5MYL","B0HFMZQ7J8","B0HJWP67SM","B0H4L1FNVD","B0HGQR31VZ","B0HCV5NBLK","B0H6P97KM1","B0FHJ2XM6K","B0H36TVLG9","B0HKS5M5MP","B0H8X1K7WB","B08JPS1LK8"],None,PHOTO+"622be54a-9644-43b1-834c-63fd88c39432?tag="+TAG))
 P.update({"B0DJVV3GMP":"Easly 77\" x 38\" arched floor mirror, gold","B0CT9WGRDY":"Nathan James Beacon woven counter stools, set of 2","B0GN9QJ47W":"Woven rope-back dining chairs, set of 2","B0HB497V91":"Nathan James Syd arched bookcase"})
-# Prices checked 2026-11-13. BIG = $100+ pieces that get an "Add to cart" button (longer Amazon credit window).
-BIG = set("""B01L8BZIMO B06XVSZVN1 B08BJD4Y9P B0897VQ1LD B07G1B6WT9 B08Z8HVLFL B09FFMWXKG B0B74T71ND B0B9HH5TCG B0BVXHZBXD B0BFVHZRSF B0B84LHZ99 B0B9S3LNCQ B0BS75H57L B0C6LHK6LG B0C4C3VPPL B0CLSY54SD B0CW8YJXG2 B0CW4CYY2C B0D1LP2K5Z B0CT9WGRDY B0D2Y8HJMR B0DBM3BJL6 B0D7ZWDTJG B0DJVV3GMP B0DNCQQ4J8 B0DQ5SBW2Y B0DN4THDYH B0DM9NFVRK B0F13RH2CM B0F1FJSXHM B0F1M3HK7H B0F8Z7R7JT B0F6YD9Y22 B0FCS74KXG B0FGPG2Q4H B0FHHB3ZNN B0FL1NRT5W B0FPF2FQV4 B0FSKL5257 B0FVSD1WCV B0G1H15JY6 B0FX9ZWF9V B0G1Y736R6 B0GCMCB67M B0GBVC9WWB B0GN9QJ47W B0GLZ4QM5Z B0GR4PYCW7 B0GTMQQFYZ B0GS1CBJR1 B0GVS552M5 B0GYT15MS2 B0GZ4HRGNZ B0H1L29HKW B0H2TYNT31 B0H5CKFVYT B0H5HX75HQ B0H8N3G5LW B0HB497V91 B0HDRPY4N4""".split())
-# Showing as unavailable on Amazon on 2026-11-16: hidden from shopping lists until back in stock or replaced.
-UNAVAIL = set("""B095Z3LWCB B08BZBHLBR B0D2116SPT B0FGMPKWSL B0GMVJ32ZJ B0GRTZS1B9 B0H6Q8DBSP B0H8XV2KJH B0GLPSYYGR B0GVS552M5 B0GXGWNXBH B0GXH212ZK""".split())
+# Prices checked 2026-11-30. BIG = $100+ pieces that get an "Add to cart" button (longer Amazon credit window).
+BIG = set("""B002MV54B0 B01GJY48JO B01L8BZIMO B06XVSZVN1 B07G1B6WT9 B0897VQ1LD B08BJD4Y9P B08GL2W6WY B08Z8HVLFL B09FFMWXKG B09LDG97WH B0B74T71ND B0B9HH5TCG B0BCKSFQWK B0BFVHZRSF B0BQVY5V8D B0BRQM5BVT B0BS75H57L B0BVXHZBXD B0C1L968KY B0C4C3VPPL B0C5RK3BD5 B0C6LHK6LG B0CCBYWQDH B0CCC2BHKV B0CLSY54SD B0CT9WGRDY B0CW4CYY2C B0CW8YJXG2 B0CWH5GL6L B0D2Y8HJMR B0D34R77YW B0D7ZWDTJG B0DJQGG3XS B0DJVV3GMP B0DM9NFVRK B0DMT47JKY B0DN4THDYH B0DNCQQ4J8 B0DNLRK1Y6 B0DQ5SBW2Y B0DQ82R8TL B0DQX6TCHK B0DWJMTD62 B0F13RH2CM B0F1FJSXHM B0F1M3HK7H B0F1ZDBLKM B0F6YD9Y22 B0F8Z7R7JT B0FBPYM3XD B0FCS74KXG B0FGPG2Q4H B0FHHB3ZNN B0FL1NRT5W B0FNCSSGRZ B0FPF2FQV4 B0FSKL5257 B0FVSD1WCV B0FX9ZWF9V B0G1H15JY6 B0G1Y736R6 B0G2RDFYBG B0G4MWKCGV B0GBVC9WWB B0GCMCB67M B0GGQX2LQS B0GLGM4DLX B0GLZ4QM5Z B0GN27H1WW B0GN9QJ47W B0GND4HKDV B0GR4PYCW7 B0GS1CBJR1 B0GTMQQFYZ B0GY78DPJR B0GYT15MS2 B0GZ4HRGNZ B0H1L29HKW B0H285VLS8 B0H2TYNT31 B0H5CKFVYT B0H5HX75HQ B0H5HY12TK B0H6LVKTR4 B0H7BHBVR7 B0H8N3G5LW B0HB497V91 B0HDRPY4N4 B0HFS1RWTZ B0HHN5J6SR B0HJ7C5NVQ B0HKN9NMMC B0HLX6WYPT B0HM2XP5QV""".split())
+# Showing as unavailable on Amazon (no new offer) on 2026-11-30: hidden from shopping lists until back in stock or replaced.
+UNAVAIL = set("""B095Z3LWCB B08BZBHLBR B0D2116SPT B0FGMPKWSL B0GMVJ32ZJ B0GRTZS1B9 B0H6Q8DBSP B0H8XV2KJH B0GLPSYYGR B0GVS552M5 B0GXGWNXBH B0GXH212ZK B003KKLWVS B00DPYCM4A B0767PG537 B07V2BR4BZ B09GV787WM B0B84LHZ99 B0B9S3LNCQ B0C2P87NY8 B0D1LP2K5Z B0D9L1HRY8 B0DBM3BJL6 B0DCMFJJ7D B0DVBL912R B0FXGQVXGV B0GXGS4JKQ B0H83SRTSL B0H93YSR3S B0HC3BCNLB B0HGQR31VZ B0HGR6ZR73""".split())
 
 P.update({"B0DZP1K85Z":"Red, white and blue dobby stripe runner","B0CTD5PMQX":"Woven rattan placemats, set of 4","B002S0RX1O":"Polish pottery blue stars dinner plate","B0GLPSYYGR":"Patriotic 10\" plates, set of 4","B0CX4XDV3Q":"4th of July pillow covers, set of 2","B0C7J1F1L2":"Weathered wood serving tray",
  "B06XTJ73XJ":"Classic USA stripe table runner","B07NR9SGR8":"Classic USA stripe napkins, set of 4","B0GXH212ZK":"Vintage Americana melamine salad bowl","B0GXGTW59Y":"Vintage Americana melamine tumblers","B07CYWKJRY":"Round woven placemats, set of 6","B0GVT6NNNY":"Patriotic chenille lumbar pillow covers, set of 2",
@@ -113,20 +113,13 @@ HROOMS += [
 P.update({"B0GY78DPJR": "47 inch round reclaimed pine pedestal dining table", "B0DMT47JKY": "Rattan door entry cabinet, light oak",
           "B0GLGM4DLX": "42 inch water hyacinth storage trunk", "B0F1ZDBLKM": "Square glass top coffee table with rattan shelf",
           "B0FBPYM3XD": "22 inch rattan 3 tier nightstand"})
-BIG |= {"B0GY78DPJR", "B0DMT47JKY", "B0GLGM4DLX", "B0F1ZDBLKM", "B0FBPYM3XD"}
 P.update({"B0C1L968KY": "Woven back counter stool", "B0DWJMTD62": "Beige barrel dining chairs on casters, set of 2"})
-BIG |= {"B0DWJMTD62"}
 P.update({"B0GGQX2LQS": "Rattan headboard queen bed frame", "B0FNCSSGRZ": "Oversized swivel barrel chair, beige chenille"})
-BIG |= {"B0GGQX2LQS", "B0FNCSSGRZ"}
 
 P.update({"B0CWH5GL6L":"Round fluted drum coffee table, oak","B0HFS1RWTZ":"Cane back dining chairs, set of 2"})
-BIG |= {"B0CWH5GL6L", "B0HFS1RWTZ"}
 P.update({"B0DNT1GDW7":"White cotton quilt set, king"})
-BIG |= {"B0DNT1GDW7"}
 P.update({"B09LDG97WH":"Meridian Oakhill solid mango fluted coffee table, 36\""})
-BIG |= {"B09LDG97WH"}
 P.update({"B0HHN5J6SR":"8 ft pre-lit Christmas tree, warm white"})
-BIG |= {"B0HHN5J6SR"}
 P.update({"B09GV787WM":"Loloi Amber Lewis Billie rug","B0C5RK3BD5":"Upholstered farmhouse dining bench","B0DNLRK1Y6":"Linen dining chairs, set of 2","B0DVBL912R":"Thanksgiving table find",
 "B08GL2W6WY":"Modway Draper tufted headboard","B0DJQGG3XS":"Framed vintage landscape print set","B0C2P87NY8":"Vintage print set, 9 pieces","B0GN27H1WW":"Tribesigns rectangular coffee table","B0H6LVKTR4":"63\" solid wood shoe storage bench",
 "B0H8J573ZN":"Woven rattan tree collar, 28\"","B0D76DXNM9":"Champagne shatterproof ornaments, 32 ct","B09CMDR2D6":"Champagne sparkly ornaments","B0GZNYDS7D":"Neutral ornament set, 48 pc","B0D4Q1J7PP":"Champagne gold velvet ribbon",
@@ -134,15 +127,12 @@ P.update({"B09GV787WM":"Loloi Amber Lewis Billie rug","B0C5RK3BD5":"Upholstered 
 "B0HBBVZDM2":"Plaid brushed throw, 60x80","B0HBBVWCVG":"Plaid faux fur throw","B0B6G99NZV":"Red tartan linen napkins, set of 4","B0D8JG8T7R":"White stripe linen napkins, set of 4","B0DRBMWKM4":"Round woven placemats, set of 6",
 "B0GSZPQFHH":"Rustic ceramic vase with handles","B0GRNDLFKZ":"Gold framed landscape painting","B0DSW7XDT9":"Antique brass candlesticks","B0BCKSFQWK":"Wicker firewood basket","B0DPC5KD18":"Dried flower bouquet","B0D8HSSLZH":"Faux leather book boxes, set of 3","B08ZCZXFRB":"Arched 3 panel fireplace screen",
 "B0F42DJ5RD":"Stoneware mugs, set of 4","B0GR6BC7VZ":"Sage green mug set of 6","B01F53TT8A":"Carved wood tray with handles","B01EIJ0P6W":"Anchor Hocking 1 gallon glass jars, set of 2","B0B28VPQCY":"Glass clamp lid jar","B00266UIP8":"Vintage stripe dish towels, set of 3","B0F8Q4KKZG":"Small faux potted plant"})
-BIG |= {"B09GV787WM","B0C5RK3BD5","B0DNLRK1Y6","B08GL2W6WY","B0GN27H1WW","B0H6LVKTR4","B0BCKSFQWK"}
 P.update({'B0CBB3D84J': 'Hanobe 17.7" round wood tray', 'B0H9RWQ9WK': 'Real touch cedar garland, 6 ft', 'B08DP4BKGX': 'Bottle brush trees with wood bases', 'B0DZX91Q4H': 'ZICOTO decorative books, set of 2', 'B07W554ZNB': 'Brass taper candle holders, set of 3', 'B07DWH5J2S': 'White taper candles, 10 in, 12 pack', 'B0D5BJ3JTR': 'Pine and berry candle rings, set of 4', 'B0DN21MGZK': 'Marble base brass buffet lamps, set of 2', 'B0FM1TLG14': '20" Norfolk cedar wreath', 'B0FH4XMG94': 'Burgundy velvet ribbon, 1 in', 'B0FJCQHK5B': 'Large rustic white ceramic vase', 'B0FGNHZW9C': '36" Norfolk pine branches, 6 pc', 'B0CFT7H56L': 'Vintage gold bells on jute', 'B0HDD74GFM': 'Mini cabinet wreaths, set of 6', 'B088ZKRQXR': 'KitchenAid red and white towels, 4 pk', 'B0BCQRGPV3': 'Christmas tree wood serving board', 'B0DLKKZDB1': 'Creative Co-Op white pedestal bowl', 'B0D7PXBM77': 'Red ball ornaments, 24 pk', 'B0GV2VFV62': 'Brown velvet wired ribbon, 4 in', 'B09337KL6W': 'Champagne mercury glass ornaments, set of 8', 'B0FP1CFZTK': 'Neutral velvet tree bows, 12 pc', 'B0DM4TG2RK': 'Ivory ball ornaments, 12 pc', 'B0C2ML42W7': 'Red and white stripe wired ribbon', 'B0D1G162HV': 'Camel velvet wired ribbon, 2.5 in', 'B09VGDW1YZ': 'Champagne metallic wired ribbon, 2.5 in', 'B0H8J573ZN': 'Woven rattan tree collar, 28"', 'B08ZN6FYWN': 'Round woven placemats, set of 6', 'B09F2Z6PLX': 'Tartan plaid cotton napkins, 12 pk', 'B0B7W8XZYD': 'Christmas tree dinner plates, set of 4', 'B07KKP6D3Z': 'Brown kraft paper roll, 36 in', 'B0FH4Z8PHN': 'Dark green velvet ribbon, 1 in', 'B01767EKXC': 'Plain kraft gift tags with string', 'B0F5MJHCNX': 'Dried orange slices, 50 pc', 'B078NXXHKX': 'WoodWick vanilla sea salt candle', 'B0B38YC8CK': 'Cotton cable knit throw', 'B0DC6XJG1G': 'Scalloped marble cheese board', 'B0H98Z2R1J': 'Embroidered Christmas cloth napkins, set of 4', 'B0H14TXQ8V': 'Linen hemstitch cocktail napkins, 12 pc', 'B001J85V24': 'White marble wine cooler', 'B0HJFG6NZT': 'GEOMETRY Christmas wreath tea towels, set of 4', 'B071S8NQZP': 'Spode Christmas Tree trivet', 'B003KKLWVS': 'Spode Christmas Tree 3-piece serving set', 'B0GM535C8G': 'Lenox 2026 annual ornament', 'B0BSR3HCG7': 'Lenox cardinal ornament', 'B0CTXYX4HK': 'Lenox Santa fire truck ornament', 'B0CTXZJMCR': 'Lenox snow globe tree ornament', 'B0GVY28QZS': '2 ft prelit tabletop Christmas tree', 'B0BQVY5V8D': 'Black windsor dining chairs, set of 4'})
-BIG |= {"B0BQVY5V8D"}
 # Washington Spruce tree dupe page: everything tagged in the storefront tree photo (Clare, 2026-11-15)
-P.update({"B0DCMFJJ7D":"Woven rattan tree collar, 28\"","B002MV54B0":"Safavieh natural fiber area rug, 8x10","B0CN8ZL7JS":"Chunky knit throw blanket, cream",
+P.update({"B0DCMFJJ7D":"Woven rattan tree collar, 28\"","B0FHWL1F8L":"Woven water hyacinth tree collar, 28\"","B002MV54B0":"Safavieh natural fiber area rug, 8x10","B0CN8ZL7JS":"Chunky knit throw blanket, cream",
  "B0GWZ2R6YN":"Antique gold and ivory velvet ball ornaments, set of 15","B0DCMN576S":"Gold mercury glass ball ornaments, set of 12",
  "B09BFJ286Y":"Champagne glass ball ornaments, set of 9","B0DJ55WG8F":"Champagne gold glitter ball ornaments, set of 12",
  "B0FP1CFZTK":"Neutral velvet ribbon bows, set of 12","B0CJDQP8CT":"Champagne gold velvet wired ribbon, 2.5\"","B0H7CFDNBS":"Kraft nesting gift boxes with velvet ribbon, set of 5"})
-BIG |= {"B002MV54B0"}
 # Christmas pages: fill gaps so each page matches its storefront photo (Clare, 2026-11-15)
 P.update({"B00DPYCM4A":"Peking Handicraft wreath hook pillow"})
 P.update({"B0CH9WLJLQ":"Christmas tree dinner plates, red plaid rim, set of 4"})
@@ -154,15 +144,14 @@ P.update({"B0DM11F5CT":"Needlepoint personalized stockings, Santa, angel, bear, 
  "B0FBL5S26Z":"24 in pre-lit pine wreath with berries and pine cones"})
 HROOMS.insert(1, ("christmas-stockings-mantel","The Traditional Needlepoint Stocking Mantel","christmas","Vintage-inspired needlepoint stockings with red velvet cuffs, a lit pine and berry garland, brass candlesticks with red tapers and a velvet bow wreath.","img:christmas-stockings-mantel",
  ["B0DM11F5CT","B009ZX5LLQ","B0HKS5M5MP","B0C2H7XJZ9","B0B6P231V9","B0FBL5S26Z","B0HCNJ3MZN","B0DSW7XDT9","B07W554ZNB","B0CD2367SW","B0F7R3NH3S","B0H6W2G9SL","B0DDXGC2CP"],None,PHOTO+"b2caccab-1803-4652-b9e8-4ff61b82ab50?tag="+TAG))
-P.update({"B0H5B23V5R":"Giant velvet tartan plaid bow tree topper","B09337KL6W":"Champagne mercury glass ornaments, set of 8","B07HNJLRGJ":"Red plaid Christmas stockings, 19 in, set of 3","B09F2Z6PLX":"Tartan plaid cotton napkins, 12 pk","B0HGF94N1P":"Cedar garland, 9 ft","B0H9RWQ9WK":"Real touch cedar garland, 6 ft","B0DCMFJJ7D":"Woven rattan tree collar, 28\""})
+P.update({"B0H5B23V5R":"Giant velvet tartan plaid bow tree topper","B09337KL6W":"Champagne mercury glass ornaments, set of 8","B07HNJLRGJ":"Red plaid Christmas stockings, 19 in, set of 3","B09F2Z6PLX":"Tartan plaid cotton napkins, 12 pk","B0HGF94N1P":"Cedar garland, 9 ft","B0H9RWQ9WK":"Real touch cedar garland, 6 ft","B0DCMFJJ7D":"Woven rattan tree collar, 28\"","B0FHWL1F8L":"Woven water hyacinth tree collar, 28\""})
 
 # Room scene for the pre-lit tree lives under Holiday recreated rooms, not PB dupes (Clare, 2026-11-16)
 HROOMS.insert(2, ("cream-and-gold-christmas-tree","The Cream and Gold Christmas Tree","christmas","A full pre-lit tree with cream and gold ornaments, gold velvet bows, a woven tree collar and wrapped gifts in a white paneled living room.","img:dupe-prelit-christmas-tree",
- ["B0HHN5J6SR","B0DCMFJJ7D","B002MV54B0","B0CN8ZL7JS","B0GWZ2R6YN","B0DCMN576S","B09BFJ286Y","B0DJ55WG8F","B0FP1CFZTK","B0CJDQP8CT","B0H7CFDNBS"],None,PHOTO+"32133c07-9aab-4aa6-91c2-fe44aa125fe0?tag="+TAG))
+ ["B0HHN5J6SR","B0FHWL1F8L","B002MV54B0","B0CN8ZL7JS","B0GWZ2R6YN","B0DCMN576S","B09BFJ286Y","B0DJ55WG8F","B0FP1CFZTK","B0CJDQP8CT","B0H7CFDNBS"],None,PHOTO+"32133c07-9aab-4aa6-91c2-fe44aa125fe0?tag="+TAG))
 
 # 2026-11-18 Stewart plaid duvet dupe ($111.99)
 P.update({"B0CCBYWQDH":"Red tartan plaid duvet cover set with 2 shams, Full/Queen"})
-BIG |= {"B0CCBYWQDH"}
 
 # 2026-11-19 Plaid Christmas bedroom (Clare's storefront photo 81a5c425). Everything tagged in the photo, checked live 2026-11-19.
 P.update({"B0CCC2BHKV":"Levtex Spencer red tartan plaid duvet cover set with 2 shams, King",
@@ -173,7 +162,6 @@ P.update({"B0CCC2BHKV":"Levtex Spencer red tartan plaid duvet cover set with 2 s
  "B0G2RDFYBG":"25 in vintage white ceramic table lamp",
  "B09G74QWZH":"Napa Home & Garden Gilda vase, medium",
  "B0H8712VTD":"Faux pine and red berry stems, 30 pieces"})
-BIG |= {"B0CCC2BHKV","B0HHMLRN5V"}
 HROOMS.insert(3, ("plaid-christmas-bedroom","The Plaid Christmas Bedroom","christmas","Red tartan plaid bedding, a vintage woody wagon Christmas tree pillow, an evergreen berry wreath and a woven bench at the foot of the bed.","img:plaid-christmas-bedroom",
  ["B0CCC2BHKV","B01M19J42D","B0FK3W2HLW","B0HHMLRN5V","B0HDSNMP4Q","B0G2RDFYBG","B09G74QWZH","B0H8712VTD"],None,PHOTO+"81a5c425-8ef3-4052-94df-6e815c0456ce?tag="+TAG))
 
@@ -186,7 +174,6 @@ P.update({"B0C9KZ75ZD":"Nautica red and green patchwork plaid quilt set with sha
  "B0H285VLS8":"Huuger 27 in tall farmhouse nightstand with charging station",
  "B0G4MWKCGV":"Gertmenian chunky weave area rug, 8 x 10",
  "B0CSL9X436":"Nestl white pillow shams, set of 2"})
-BIG |= {"B0C9KZ75ZD","B01GJY48JO","B0HKN9NMMC","B0H285VLS8","B0G4MWKCGV"}
 HROOMS.insert(4, ("patchwork-plaid-christmas-bedroom","The Patchwork Plaid Christmas Bedroom","christmas","A red and green patchwork plaid quilt, an arched upholstered headboard, bronze deer lamps and a chunky woven rug for a cozy cabin-style Christmas bedroom.","cdn:b671b505-d8bb-4380-ac72-9d66b1c486a8/59290-9694-46b3-97ad-1c077ec6c._AC_._SX1200_SCLZZZZZZZ_.png",
  ["B0C9KZ75ZD","B0HKN9NMMC","B01GJY48JO","B0H285VLS8","B0G4MWKCGV","B07BVFC8WY","B0D4J5F3ZT","B0CSL9X436"],None,PHOTO+"96a23e44-a1bc-4276-a978-67d694983cbc?tag="+TAG))
 
@@ -204,7 +191,6 @@ HROOMS.insert(5, ("plaid-and-holly-christmas-table","A Plaid Christmas Table for
 P.update({"B0HM2XP5QV":"Wingback upholstered queen bed, beige chenille","B0HLX6WYPT":"76 in reclaimed pine double pedestal dining table","B0GND4HKDV":"Handwoven seagrass bench with back and arms",
  "B0DG9SQ8N1":"Safavieh Nysa black table lamp","B09G8H629F":"Seeded glass table lamp","B0D9CKW4CB":"Safavieh Verne black open oval table lamp",
  "B0HJ7C5NVQ":"Travertine table lamp with linen shade","B0FDLCZMGY":"Safavieh Anders glass and brass table lamps, set of 2","B0H5HY12TK":"Beige linen curved back dining chairs, set of 2"})
-BIG |= {"B0HM2XP5QV","B0HLX6WYPT","B0GND4HKDV","B0H5HY12TK","B0FDLCZMGY"}
 
 # 2026-11-20 Christmas pillow dupes
 P.update({"B0CD7QD4MJ":"Red velvet merry lumbar pillow cover, 12x20","B0D7ZHTXGT":"Green snowy tree pillow cover, 18x18","B0GSTGFMTL":"Plush Santa face pillow","B0HQX7X17K":"Red snowflake lumbar pillow covers, set of 2","B0FHP2GZFB":"Candy cane embroidered pillow covers, set of 2","B0H6QCJMKK":"Red bow wreath pillow cover, 18x18","B0CMT4V6SJ":"Plush candy cane shaped pillow"})
@@ -212,7 +198,6 @@ P.update({"B0CD7QD4MJ":"Red velvet merry lumbar pillow cover, 12x20","B0D7ZHTXGT
 P.update({"B0DQX6TCHK":"Montauk solid pine console table, driftwood, 48 in","B0H7BHBVR7":"VASAGLE 63 in console table, honey brown","B0D34R77YW":"Lexicon top-grain leather rolled arm chair, brown",
           "B0FLXQ538S":"Round solid wood mirror, natural, 24 in","B0F4K2C9ZG":"Christopher Knight Home Solis mango wood round mirror",
           "B0HC3BCNLB":"Gold metal Christmas bells, set of 3","B0H93YSR3S":"Brushed gold 10 in Christmas bells, 4 pack","B0H4F2QL9N":"Bronze 8 in Christmas bells, set of 2","B0H5R5TFHJ":"10 in gold bell with red velvet bow"})
-BIG |= {"B0DQX6TCHK","B0H7BHBVR7","B0D34R77YW"}
 
 P.update({"B0FJ1XZ48D":"Dusty blue velvet wired ribbon, 4 in","B0D2Z9SFT8":"Blue and ivory floral wired ribbon","B0DG2VR3WL":"Blue and gold ornament set, 100 pc","B08D69PHQT":"Champagne berry picks, 24 pack"})
 
@@ -224,4 +209,3 @@ P.update({"B0FXGCK77F":"Qatiby 18 inch blue gray ceramic table lamp","B09BDGBV43
  "B07M5X6X3F":"Muso Wood acacia salad servers",
  "B0DQ82R8TL":"47 inch fluted console table with drawers","B0FWRRTYPT":"24 inch gold round wall mirror","B0GSW26S7M":"13.5 inch small ceramic table lamp",
  "B0FN8BCG3R":"Real touch cedar garland, 6 ft","B0GK6KC6YF":"Rectangular water hyacinth basket"})
-BIG |= {"B0DQ82R8TL"}

@@ -16,7 +16,9 @@ VERIFY = '<meta name="p:domain_verify" content="c5fe63e05fdcd9f3ea4e04e5fee37d6a
 E = html.escape
 X = 'target="_blank" rel="noopener sponsored nofollow"'
 
-def plink(a): return f"https://www.amazon.com/dp/{a}?tag={TAG}"
+def plink(a):
+    c = CC.get(a)
+    return f"https://www.amazon.com/dp/{a}?tag={TAG}" + (f"&campaignId={c[0]}&linkCode=tr1&linkId={c[1]}" if c else "")
 def cartlink(a): return f"https://www.amazon.com/gp/aws/cart/add.html?ASIN.1={a}&Quantity.1=1&AssociateTag={TAG}"
 def cartall(items):
     q = "&".join(f"ASIN.{i}={a}&Quantity.{i}=1" for i, (_, _, a) in enumerate(items, 1))

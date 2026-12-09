@@ -932,5 +932,17 @@ _dp("wood-gallery-frame-set-10", "Living Room", "Art & Frames", "Pottery Barn 10
   ["Black only, with no gray, white or natural wood options","Thinner frame profile than Pottery Barn's","Two of the frames are long panoramic frames, so plan your layout around them"],
   ["Lay the frames out on the floor or tape paper templates to the wall before you hang anything.","Keep 2 to 3 inches between frames so the wall reads as one piece.","Center the whole group about 8 to 10 inches above a sofa or console."],
   [("Is there a dupe for the Pottery Barn gallery frame set?","The ArtbyHannah 10 pack has the same idea: ten black wood frames in mixed sizes with white mats."),("What sizes come in the Amazon set?","Two 16x16, two 12x16, two 24x6.8 and four 8x10 frames, with mats for smaller photos."),("How high should a gallery wall hang?","Keep the center of the group around 57 to 60 inches from the floor, or 8 to 10 inches above furniture.")])
+# 2026-12-09 pin run. PB price from potterybarn.com (Dec 2026). Amazon CC listing live 2026-12-09.
+_dp("stonewashed-pick-stitch-quilt", "Bedroom", "Bedding", "Pottery Barn Stonewashed Pick-Stitch Quilt", "$229 (Full/Queen, regular price, quilt only)",
+  "B0FXGL2JTP", "51FQ36GudRL", "EVERGRACEHOME Stonewashed Cotton Quilt Set, Full/Queen, Mocha Brown",
+  "Pottery Barn Stonewashed Pick-Stitch Quilt Dupe on Amazon",
+  "Mocha brown stonewashed cotton quilt with a fine grid of pick-stitching, folded back over white sheets on an oak bed with matching quilted shams, an oak nightstand and a ceramic lamp",
+  "A great Amazon look for less for the Pottery Barn Stonewashed Pick-Stitch Quilt is the EVERGRACEHOME stonewashed cotton quilt set. It has a similar washed, crinkled cotton texture with a fine allover grid of pick-stitching, and the set comes with matching shams.",
+  [("Material","100% cotton, cotton fill","100% cotton, stonewashed"),("Quilting","Hand pick-stitched","Allover pick-stitch grid"),("Finish","Stonewashed","Stonewashed, softly crinkled"),("Shams","Sold separately","Included in the set"),("Color","Several neutrals","Mocha Brown (other colors available)")],
+  ["Washed, lived-in cotton texture that looks relaxed, not stiff","Fine allover pick-stitch grid","Warm neutral color that layers with white sheets and linen"],
+  ["Machine quilted, while Pottery Barn's is hand quilted","Fewer color choices","Edge binding and stitch spacing are a little different up close"],
+  ["Fold it back a third of the way to show crisp white sheets underneath.","Layer two white euro shams behind the matching quilted shams.","Add a linen throw at the foot of the bed for a second texture."],
+  [("Is there a dupe for the Pottery Barn Stonewashed Pick-Stitch Quilt?","The EVERGRACEHOME stonewashed cotton quilt set has a similar washed cotton texture and allover pick-stitch grid."),("Does the Amazon quilt set include shams?","Yes. The set includes matching shams, while Pottery Barn sells shams separately."),("Is it the same quality as Pottery Barn?","It is a similar look in 100% cotton, but it is not the same product. Pottery Barn's quilt is hand quilted.")])
+DUPES[-1]["img"] = "dupe-stonewashed-pick-stitch-quilt"; DUPES[-1]["checked"] = "December 2026"
 for _d in DUPES:
     _d["cs"] = [(_d["cat"], _d["sub"])] + DUPE_ALSO.get(_d["slug"], [])

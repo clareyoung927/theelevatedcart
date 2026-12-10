@@ -49,6 +49,7 @@ LOCAL_ALT = {
  "halloween-haunted-manor": "Halloween dining table with a cream runner printed with a black haunted mansion, black taper candles, bats and black dinner plates",
 }
 LOCAL_ALT.update({
+"how-to-layer-rugs":"Living room with an ivory and gray vintage-style rug layered over a large natural jute rug, under a rustic wood coffee table in front of a cream linen sofa with olive and checked pillows",
 "christmas-coffee-table-decor":"Christmas coffee table styled with a round wood tray, brass taper candles, a cedar garland, decorative books and bottle brush trees",
 "christmas-entryway-table-decor":"Christmas entryway console with a cedar wreath on a round gold mirror, two brass lamps and a white vase of pine branches",
 "kitchen-christmas-decor-ideas":"White kitchen decorated for Christmas with mini wreaths on the cabinets, red striped towels and a pedestal bowl of red ornaments",

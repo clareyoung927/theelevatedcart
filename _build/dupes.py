@@ -812,6 +812,18 @@ DUPE_ALSO = {
     "pottery-barn-figural-stag-table-lamp-dupe": [("Living Room", "Table Lamps")],
     "pottery-barn-chambers-cordless-table-lamp-dupe": [("Living Room", "Table Lamps")],
 }
+# 2026-12-10 pin run. PB price from potterybarn.com search (Dec 2026). Amazon CC listing live 2026-12-10 ($84.99 shown in Creator Connections).
+_dp("honeycomb-waffle-duvet", "Bedroom", "Bedding", "Pottery Barn Honeycomb Cotton Duvet Cover", "$199 to $279 (duvet cover only, shams sold separately)",
+  "B0FJS3ZNHK", "41iyyVix0yL", "Bedsure PureWoven Cotton Waffle Weave Duvet Cover Set with Fitted Sheet, White",
+  "Pottery Barn Honeycomb Duvet Cover Dupe on Amazon",
+  "White cotton waffle weave duvet pulled loosely over a bed with matching white waffle pillow shams, a tan lumbar pillow, a folded oatmeal knit throw, an oak nightstand with a stone lamp and a jute rug",
+  "A great Amazon look for less for the Pottery Barn Honeycomb Cotton Duvet Cover is the Bedsure PureWoven cotton waffle duvet cover set. It has a similar all-over waffle texture in 100% cotton, and the set comes with matching shams and a fitted sheet.",
+  [("Material","100% cotton waffle weave","100% cotton waffle weave"),("Closure","Hidden buttons with inner ties","Buttons with 8 inner corner ties"),("Shams","Sold separately","Included in the set"),("Fitted sheet","Not included","Deep-pocket fitted sheet included"),("Colors","White and several colors","White and several colors")],
+  ["All-over honeycomb waffle texture","Breathable 100% cotton that works year round","Crisp white that layers with any quilt or throw"],
+  ["The waffle cells are a little smaller up close","Fewer color choices than Pottery Barn","It is a set, so you get a fitted sheet you may not need"],
+  ["Pull the duvet up loosely and fold one corner back to show the texture.","Add one linen or knit throw in oatmeal at the foot of the bed.","Mix the white waffle shams with one tan lumbar pillow for warmth."],
+  [("Is there a dupe for the Pottery Barn Honeycomb duvet cover?","The Bedsure PureWoven waffle duvet cover set has a similar all-over cotton waffle texture in white."),("What comes in the Amazon set?","A duvet cover, matching pillow shams and a deep-pocket fitted sheet. Pottery Barn sells the duvet cover and shams separately."),("Is it the same quality as Pottery Barn?","It is a similar look in 100% cotton, but it is not the same product, so check the listing for size and color details.")])
+DUPES[-1]["img"] = "dupe-honeycomb-waffle-duvet"; DUPES[-1]["checked"] = "December 2026"
 for _d in DUPES:
     _d["cs"] = [(_d["cat"], _d["sub"])] + DUPE_ALSO.get(_d["slug"], [])
 

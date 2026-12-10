@@ -215,5 +215,8 @@ P.update({"B07R65ZJMR":"SEOL 36 in 6-light iron candle chandelier, matte black",
 P.update({"B0FXGL2JTP":"EVERGRACEHOME stonewashed cotton quilt set, mocha brown"})
 BIG.add("B0FXGL2JTP")
 # Creator Connections campaign params, appended to product links so the campaign bonus applies (tag is still set per section).
-CC = {"B0FXGL2JTP": ("amzn1.campaign.AZ23R0RKA6YA", "amzn1.campaign.AZ23R0RKA6YA_1796763595524"),
+CC = {"B0FJS3ZNHK": ("amzn1.campaign.2DBWJ5GDAF2XY", "amzn1.campaign.2DBWJ5GDAF2XY_1796763494918"),
+      "B0FXGL2JTP": ("amzn1.campaign.AZ23R0RKA6YA", "amzn1.campaign.AZ23R0RKA6YA_1796763595524"),
       "B0GBVC9WWB": ("amzn1.campaign.2IYIAB4EL3DVS", "amzn1.campaign.2IYIAB4EL3DVS_1796763347822")}
+
+P.update({"B0FJS3ZNHK":"Bedsure waffle duvet cover set, white"})

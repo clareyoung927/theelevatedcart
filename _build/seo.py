@@ -27,7 +27,7 @@ GUIDE_SEO = {
   ("What should go on a nightstand?","A lamp, a short stack of books and one personal piece such as a small vase or framed photo."),
   ("Do nightstands need to match?","No. Pieces in a similar height and tone look collected rather than matched.")]),
 "throw-pillow-formula": ("How do you arrange throw pillows on a sofa?",
- "Place two 22-inch squares at each end, two 20-inch squares in a second texture in front of them, and one lumbar in the middle. Stay in one color family and vary the textures.",
+ "Place one 22-inch square at each end, one 20-inch square in a second texture in front of each, and one lumbar in the middle. Stay in one color family and vary the textures.",
  [("How many throw pillows go on a sofa?","Four to five: two pairs of squares plus one lumbar works on most standard sofas."),
   ("What size insert should you use for a pillow cover?","Use an insert about 2 inches larger than the cover for a full, plump look."),
   ("How do you mix pillow patterns?","Keep one color family and vary scale and texture, such as a solid linen, a woven stripe and a boucle.")]),

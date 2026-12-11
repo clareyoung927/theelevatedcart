@@ -220,3 +220,7 @@ CC = {"B0FJS3ZNHK": ("amzn1.campaign.2DBWJ5GDAF2XY", "amzn1.campaign.2DBWJ5GDAF2
       "B0GBVC9WWB": ("amzn1.campaign.2IYIAB4EL3DVS", "amzn1.campaign.2IYIAB4EL3DVS_1796763347822")}
 
 P.update({"B0FJS3ZNHK":"Bedsure waffle duvet cover set, white"})
+
+# 2026-12-11 Guest Suite Edit (Clare's storefront list 3Q8OVBQ5Y4QVA)
+P.update({"B0DJSSN761":"Bedsure muslin duvet cover set, linen","B0FXGHV2VV":"EverGrace cotton gauze matelasse coverlet set, dusty blue","B0862F2FS2":"FREELOVE 5 in brushed gold round tray","B0H38PBPSW":"Sylve handled ceramic vase","B0F9PBGVQT":"AMOAMI thin chenille bath mat, beige"})
+CC.update({"B0DJSSN761":("amzn1.campaign.2GOP4NVVPXCZM",""),"B0FXGHV2VV":("amzn1.campaign.1UIIHHQJCSXRK",""),"B0862F2FS2":("amzn1.campaign.3QVBOKC0Q8JHB",""),"B0H38PBPSW":("amzn1.campaign.1EPCEM57YJ31P",""),"B0F9PBGVQT":("amzn1.campaign.7DPWDOAF5C6U","")})

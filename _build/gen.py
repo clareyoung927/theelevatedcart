@@ -49,6 +49,7 @@ LOCAL_ALT = {
  "halloween-haunted-manor": "Halloween dining table with a cream runner printed with a black haunted mansion, black taper candles, bats and black dinner plates",
 }
 LOCAL_ALT.update({
+"guest-suite-edit":"Guest bedroom with a cream channel-tufted upholstered bed, a dusty blue quilt and blue shams over cream bedding, matching light oak nightstands, a pair of stone table lamps with linen shades and two framed blue botanical prints above the bed",
 "how-to-layer-rugs":"Living room with an ivory and gray vintage-style rug layered over a large natural jute rug, under a rustic wood coffee table in front of a cream linen sofa with olive and checked pillows",
 "christmas-coffee-table-decor":"Christmas coffee table styled with a round wood tray, brass taper candles, a cedar garland, decorative books and bottle brush trees",
 "christmas-entryway-table-decor":"Christmas entryway console with a cedar wreath on a round gold mirror, two brass lamps and a white vase of pine branches",
@@ -110,7 +111,7 @@ for _s in ("christmas-coffee-table-decor", "christmas-entryway-table-decor", "ch
 GUIDE_GROUPS = ["Living Room", "Dining & Kitchen", "Bedroom", "Entryway", "Holiday"]
 GUIDE_SUB = {"art-above-sofa": "Art & Walls", "rug-size-guide": "Rugs", "coffee-table-formula": "Coffee Tables", "throw-pillow-formula": "Pillows",
              "layered-neutral-bed": "Bedding", "nightstand-styling": "Nightstands", "dining-chandelier-size": "Lighting", "sideboard-styling": "Sideboards & Buffets",
-             "entryway-drop-zone": "Drop Zones"}
+             "entryway-drop-zone": "Drop Zones", "guest-bedroom-ideas": "Guest Rooms"}
 for g in GUIDES:
     img, alt = imginfo(g[4])
     guides.append(dict(slug=g[0], title=g[1], cat=g[2], hol=g[3], img=img, alt=alt, dek=g[5], body=g[6],

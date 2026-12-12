@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-11T03:30Z",
+"fetched": "2026-12-12T03:24Z",
 "images": {
 "B001GI7QZC": {
 "h": 288,
@@ -214,6 +214,11 @@
 "B0821Y5BS3": {
 "h": 500,
 "url": "https://m.media-amazon.com/images/I/41d3hgZUG-L._SL500_.jpg",
+"w": 500
+},
+"B0862F2FS2": {
+"h": 500,
+"url": "https://m.media-amazon.com/images/I/4142vSrNSzL._SL500_.jpg",
 "w": 500
 },
 "B088FLY7S8": {
@@ -806,6 +811,11 @@
 "url": "https://m.media-amazon.com/images/I/41afdm86ApL._SL500_.jpg",
 "w": 500
 },
+"B0DJSSN761": {
+"h": 500,
+"url": "https://m.media-amazon.com/images/I/41ARgWJbqdL._SL500_.jpg",
+"w": 381
+},
 "B0DJVV3GMP": {
 "h": 500,
 "url": "https://m.media-amazon.com/images/I/51pFz8X-5tL._SL500_.jpg",
@@ -1041,6 +1051,11 @@
 "url": "https://m.media-amazon.com/images/I/51aFkIt2aDL._SL500_.jpg",
 "w": 500
 },
+"B0F9PBGVQT": {
+"h": 500,
+"url": "https://m.media-amazon.com/images/I/51FvcwT9BuL._SL500_.jpg",
+"w": 500
+},
 "B0F9XDDL8Z": {
 "h": 500,
 "url": "https://m.media-amazon.com/images/I/51eGUjwCHZL._SL500_.jpg",
@@ -1221,6 +1236,11 @@
 "url": "https://m.media-amazon.com/images/I/31M6raQO0EL._SL500_.jpg",
 "w": 500
 },
+"B0FXGHV2VV": {
+"h": 500,
+"url": "https://m.media-amazon.com/images/I/41yxXYtrMUL._SL500_.jpg",
+"w": 500
+},
 "B0FYV1Q29S": {
 "h": 500,
 "url": "https://m.media-amazon.com/images/I/416hOP2qvcL._SL500_.jpg",
@@ -1388,8 +1408,8 @@
 },
 "B0GSZPQFHH": {
 "h": 500,
-"url": "https://m.media-amazon.com/images/I/515rwKxsSWL._SL500_.jpg",
-"w": 469
+"url": "https://m.media-amazon.com/images/I/41jbcF+xCyL._SL500_.jpg",
+"w": 500
 },
 "B0GTMQQFYZ": {
 "h": 350,
@@ -1524,6 +1544,11 @@
 "B0H36TVLG9": {
 "h": 500,
 "url": "https://m.media-amazon.com/images/I/51qyFp2OZDL._SL500_.jpg",
+"w": 500
+},
+"B0H38PBPSW": {
+"h": 500,
+"url": "https://m.media-amazon.com/images/I/41MfFQmwzaL._SL500_.jpg",
 "w": 500
 },
 "B0H39BFCKF": {

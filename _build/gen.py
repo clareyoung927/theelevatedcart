@@ -111,7 +111,7 @@ for _s in ("christmas-coffee-table-decor", "christmas-entryway-table-decor", "ch
 GUIDE_GROUPS = ["Living Room", "Dining & Kitchen", "Bedroom", "Entryway", "Holiday"]
 GUIDE_SUB = {"art-above-sofa": "Art & Walls", "rug-size-guide": "Rugs", "coffee-table-formula": "Coffee Tables", "throw-pillow-formula": "Pillows",
              "layered-neutral-bed": "Bedding", "nightstand-styling": "Nightstands", "dining-chandelier-size": "Lighting", "sideboard-styling": "Sideboards & Buffets",
-             "entryway-drop-zone": "Drop Zones", "guest-bedroom-ideas": "Guest Rooms"}
+             "entryway-drop-zone": "Drop Zones", "guest-bedroom-ideas": "Guest Rooms", "small-living-room-ideas": "Small Spaces", "small-space-lighting": "Lighting"}
 for g in GUIDES:
     img, alt = imginfo(g[4])
     guides.append(dict(slug=g[0], title=g[1], cat=g[2], hol=g[3], img=img, alt=alt, dek=g[5], body=g[6],

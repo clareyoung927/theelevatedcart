@@ -76,4 +76,24 @@ GUIDES = [
 <h2>Measurements that make it look right</h2><ul><li>Fold the coverlet so it covers the bottom two-thirds of the bed and hangs evenly on both sides.</li><li>Lamp shades should land around eye level when you sit up in bed, about 58 to 64 inches from the floor.</li><li>Hang art 6 to 10 inches above the top of the headboard, and center a pair of frames over the bed.</li><li>Keep nightstands within 2 to 3 inches of mattress height.</li></ul>
 <h2>Stock it like a hotel</h2><p>Put a carafe and glass, a phone charger and the tray on one nightstand. Fold a spare blanket at the foot of the bed, clear one drawer and leave a few empty hangers. Those small things are what guests remember.</p><p><i>The bed, nightstands, art and styling props in the photo are not part of the six linked finds.</i></p>""",
 ["B0DJSSN761","B0FXGHV2VV","B0G8H85L4T","B0862F2FS2","B0H38PBPSW","B0F9PBGVQT"],None),
+("small-living-room-ideas","Small Living Room Ideas: 6 Mistakes That Make It Feel Smaller","Living Room",None,"room:12","Most small living rooms are not too small. They are just arranged like big ones.",
+"""<p>A small living room can look every bit as finished as a big one. It usually comes down to six fixable mistakes.</p>
+<h2>1. The rug is too small</h2><p>A little rug floating in the middle shrinks the room around it. Choose one large enough for the front legs of every seat to sit on it.</p>
+<h2>2. Everything is pushed against the walls</h2><p>Pull the sofa forward even 3 or 4 inches. That sliver of shadow behind it makes the room feel deeper.</p>
+<h2>3. There is only one light, and it's on the ceiling</h2><p>One overhead light flattens a room. Use three sources at different heights. When floor space is tight, put them on the wall. See <a href="/guides/small-space-lighting/">small-space lighting</a>.</p>
+<h2>4. The coffee table is too big, or missing</h2><p>Leave 14 to 18 inches between the sofa and the table. Nesting tables are the easy answer: pull them apart for guests, tuck them together after.</p>
+<h2>5. Every piece does only one job</h2><p>Look for a coffee table that stores blankets, a console that fits behind the sofa and a chair that swivels to face both the sofa and the TV.</p>
+<h2>6. There's no mirror</h2><p>Set a tall mirror across from or beside a window. It doubles the daylight and reads like another opening in the wall.</p>
+<h2>Where to start</h2><p>Fix the rug and the lighting first. Those two change the room most, even if the furniture stays the same.</p>""",
+["B0FHHB3ZNN","B0F6YD9Y22","B0GLGM4DLX","B0DQ82R8TL","B0DJVV3GMP","B06XVSZVN1"],None),
+("small-space-lighting","Small-Space Lighting: 6 Lights That Save Room","Living Room",None,"room:2","No room for a side table? Put the light somewhere else.",
+"""<p>Lamps make a room feel finished, but most of them need a table to stand on. In a small space, these are the ways around that.</p>
+<h2>Plug-in swing arm sconces</h2><p>They hang on the wall, plug into a regular outlet and swing out when you want to read. Good beside a sofa or a bed, and no electrician needed.</p>
+<h2>Battery sconces</h2><p>No wiring and no cord to hide, which makes them a favorite for renters. Use them on either side of art or a mirror.</p>
+<h2>A slim floor lamp</h2><p>Choose a narrow pole and a small base, then slide it into the gap beside the sofa.</p>
+<h2>An arc lamp</h2><p>The base stands behind or beside the seat and the light reaches over it, so you get a reading light without a side table.</p>
+<h2>A candlestick table lamp</h2><p>If you do have a small table, a slim base leaves room for a cup of coffee.</p>
+<h2>A cordless lamp</h2><p>Perfect for a bookshelf or console with no outlet nearby.</p>
+<h2>How many you need</h2><p>Aim for three light sources in a living room, at three different heights. Warm white bulbs (2700K) keep it cozy.</p>""",
+["B0BGLDF1KQ","B0GGBR4TZG","B06XVSZVN1","B07TR3N7ZW","B0DG9SQ8N1","B0CH6LK53Y"],None),
 ]

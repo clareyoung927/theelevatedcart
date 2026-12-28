@@ -1,5 +1,15 @@
 # AEO content: quick answer + FAQs per guide slug
 GUIDE_SEO = {
+"small-living-room-ideas": ("How do you make a small living room look bigger?",
+ "Use a rug large enough for the front legs of every seat, pull the sofa a few inches off the wall, add three light sources at different heights, keep 14 to 18 inches between the sofa and coffee table, and place a tall mirror near a window.",
+ [("What size coffee table works in a small living room?","Look for one about two-thirds the length of your sofa, with 14 to 18 inches of space around it. Nesting tables give you flexibility when guests come over."),
+  ("Should furniture touch the walls in a small living room?","Not always. Pulling the sofa forward even 3 or 4 inches adds depth and makes the room feel less boxed in."),
+  ("What can I use instead of a sectional in a small room?","A smaller sofa with one or two swivel chairs seats nearly as many people and leaves clear paths to walk through.")]),
+"small-space-lighting": ("What is the best lighting for a small living room?",
+ "Wall-mounted and slim lights work best because they save floor and table space. Combine plug-in or battery sconces, a slim floor lamp and one small table or cordless lamp for three light sources at different heights.",
+ [("Do plug-in sconces need an electrician?","No. They mount to the wall with screws and plug into a regular outlet. A cord cover hides the wire if you want a built-in look."),
+  ("How high should wall sconces be?","About 60 inches from the floor to the center of the light is a good starting point. Beside a sofa or bed, lower them so the bottom of the shade is near eye level when you're seated."),
+  ("How many lamps does a small living room need?","Aim for three light sources at different heights, such as a sconce, a floor lamp and a small table lamp.")]),
 "layered-neutral-bed": ("How do you layer a neutral bed so it looks styled?",
  "Build five layers in one color family: crisp sheets, a light duvet or coverlet, a folded quilt a shade darker, a textured throw near the foot, and pillows (two sleeping pillows, two euro shams, one lumbar). Varying texture is what makes it look designer.",
  [("What pillows go on a styled king or queen bed?","Two sleeping pillows, two euro shams behind them and one lumbar in front is the classic formula for a full, hotel-style look."),

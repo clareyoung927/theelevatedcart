@@ -958,3 +958,13 @@ _dp("stonewashed-pick-stitch-quilt", "Bedroom", "Bedding", "Pottery Barn Stonewa
 DUPES[-1]["img"] = "dupe-stonewashed-pick-stitch-quilt"; DUPES[-1]["checked"] = "December 2026"
 for _d in DUPES:
     _d["cs"] = [(_d["cat"], _d["sub"])] + DUPE_ALSO.get(_d["slug"], [])
+
+# 2026-12-28: The Elevated Cart's own editorial photos replace the Amazon product pictures on these pages (approved by Clare).
+_OWN_PHOTOS = {
+ "pottery-barn-chunky-wool-jute-rug-dupe": ("dupe-chunky-woven-rug", "Chunky woven ivory and soft gray area rug under a round oak coffee table and a cream slipcovered sofa, with morning light on an oak floor"),
+ "pottery-barn-leah-iron-swing-arm-sconce-dupe": ("dupe-plug-in-swing-arm-sconces", "Two lit brushed brass plug-in swing arm wall sconces with off-white tapered shades on olive green walls, one on each side of a window above a cushioned window seat"),
+ "pottery-barn-vintners-upholstered-bed-dupe": ("dupe-arched-upholstered-bed", "King bed with an arched wood-framed linen headboard and matching footboard, white bedding and a folded moss green quilt in a sunlit plaster bedroom"),
+}
+for _d in DUPES:
+    if _d["slug"] in _OWN_PHOTOS:
+        _d["img"], _d["alt"] = _OWN_PHOTOS[_d["slug"]]

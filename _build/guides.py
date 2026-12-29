@@ -107,4 +107,14 @@ GUIDES = [
 <h2>How to pick the right size</h2><p>Beside a sofa, the bottom of the shade should sit near eye level when you are seated. On a nightstand, aim for shoulder to chin height when you are sitting up in bed.</p>
 <h2>How to mix them</h2><p>Lamps in one room do not have to match. Repeat one thing, like a white shade or a touch of brass, and let the bases differ.</p>""",
 ["B0FXGCK77F","B09BDGBV43","B0HJ7C5NVQ","B0FDLCZMGY","B0DG9SQ8N1","B0D9CKW4CB"],None),
+("nancy-meyers-bedroom-look","Nancy Meyers Bedroom Look: 5 Amazon Furniture Finds","Bedroom",None,"img:nancy-meyers-bedroom-look","Curved linen, dark walnut, woven seagrass and one soft blue.",
+"""<p>The bedrooms in Nancy Meyers movies feel warm, layered and a little lived in. Nothing looks like it came as a set. You can get close with a few good pieces of dark wood, plenty of cream and one soft blue.</p>
+<h2>1. The bed: curved wood and linen</h2><p>Start with a shape that has some history to it. The Merax bed has a curved wood frame around a linen panel, with an upholstered footboard to match. It is in the spirit of the Pottery Barn Vintners. <a href="/dupes/pottery-barn-vintners-upholstered-bed-dupe/">See the side-by-side</a>.</p>
+<h2>2. The dresser: dark walnut, small brass knobs</h2><p>A long, low dresser anchors the wall across from the bed. This one is 63 inches wide with nine framed drawers and comes with two base styles. Its walnut finish sits close to the bed without matching it exactly, which is the point.</p>
+<h2>3. The bench: something woven</h2><p>A seagrass seat keeps all that wood from feeling heavy. The GORELAX bench is 40 inches wide, so it looks best with a queen or full bed. At the foot of a king, expect it to sit well inside the edges. <a href="/dupes/pottery-barn-malibu-woven-backless-bench-dupe/">See the side-by-side</a>.</p>
+<h2>4. The lamp: textured cream ceramic</h2><p>At 25 inches tall, this one has enough presence for a dresser. Use a warm white bulb (2700K).</p>
+<h2>5. The mirror: small and round</h2><p>This natural wood mirror is 24 inches across. It suits the space beside a lamp. Choose a larger one if you want to fill the wall. <a href="/dupes/pottery-barn-field-wood-round-mirror-dupe/">See the side-by-side</a>.</p>
+<h2>The finishing layers</h2><ul><li>Ivory bedding with one faded blue quilt folded at the foot.</li><li>A worn, vintage-style rug under the bottom two-thirds of the bed.</li><li>White flowers in a plain pitcher.</li><li>Linen curtains hung close to the ceiling.</li></ul>
+<p><i>The bedding, rug, curtains and flowers in the photo are styling only and are not part of the five linked finds. The photo is an AI-styled room.</i></p>""",
+["B0HKN9NMMC","B0H45DMVZ7","B0HHMLRN5V","B0G2RDFYBG","B0FLXQ538S"],None),
 ]

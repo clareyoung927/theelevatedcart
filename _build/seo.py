@@ -1,5 +1,10 @@
 # AEO content: quick answer + FAQs per guide slug
 GUIDE_SEO = {
+"nancy-meyers-bedroom-look": ("How do you get the Nancy Meyers bedroom look?",
+ "Mix a curved upholstered bed, a dark wood dresser and one woven piece, then layer ivory bedding with a single soft blue. Add a ceramic lamp, a vintage-style rug and fresh white flowers so the room feels collected rather than matched.",
+ [("What colors are in a Nancy Meyers bedroom?","Mostly cream and ivory with warm wood tones and one quiet accent, usually a faded blue or soft green."),
+  ("Should the bed and dresser match?","No. Similar wood tones in different shapes look more collected than a matching set."),
+  ("How wide should a bench at the foot of the bed be?","About two-thirds to three-quarters of the bed's width. That is roughly 40 to 45 inches for a queen and 50 to 57 inches for a king.")]),
 "amazon-lamps-that-look-like-pottery-barn": ("Which Amazon lamps look like Pottery Barn?",
  "Six good matches are a blue gray ceramic urn lamp (Faris look), an antique white ceramic globe lamp (Mccoy), a travertine column lamp (Marlo), a glass and brass pair (Dalton), a slim black candlestick lamp (Remington) and a black open oval lamp (Jasia).",
  [("How tall should a lamp be next to a sofa?","Tall enough that the bottom of the shade sits near eye level when you are seated, so you never look straight at the bulb."),

@@ -14,7 +14,7 @@ P = {
  "B0FL1NRT5W":"86\" narrow farmhouse dining table","B0CW4CYY2C":"Loloi Magnolia Home Gigi rug","B0GZ4HRGNZ":"Retro modern dining chairs, set of 2","B0BFVHZRSF":"6-light brass chandelier","B0GB8FFQJY":"Linen check table runner","B0GJJJC3BP":"Clear glass hurricane holder",
  "B0GMVJ32ZJ":"Solid wood platform bed","B0B84LHZ99":"Angelica collection rug 6x9","B0CLYVJTDL":"Nourison sand ceramic table lamp","B0BS75H57L":"Montauk 2-drawer nightstand","B01L8BZIMO":"French flax linen duvet cover","B09SHDKVMF":"Framed canvas landscape art",
  "B0GCMCB67M":"86\" narrow dining table","B095Z3LWCB":"Black slatback farmhouse dining chair","B0D7ZWDTJG":"Gold 6-light shaded chandelier","B0GWCZ13FT":"Large black ceramic vase","B0GGB6FWR2":"Glass dome hurricanes, set of 2",
- "B0FXGQVXGV":"Large framed vintage wall art","B0G255NLXB":"Chunky chenille knit throw","B0G1Y736R6":"Solid wood queen platform bed","B0F1M3HK7H":"Woven rattan pendant light","B0B9HH5TCG":"Simplihome Amherst bedside table",
+ "B0FXGQVXGV":"Large framed vintage wall art","B0G255NLXB":"Chunky chenille knit throw","B0G1Y736R6":"Solid wood queen platform bed","B0F1M3HK7H":"Woven rattan pendant light","B0H45DMVZ7":"ACCOHOHO 63 in 9-drawer dresser, walnut","B0B9HH5TCG":"Simplihome Amherst bedside table",
  "B0FSKL5257":"Oak and rattan sideboard","B0D1LP2K5Z":"Cascais 72\" dining table","B0G6Z4KK8H":"Clear glass globe pendant","B0H39M1Y7L":"Faux fall branches, set of 6","B0DM9NFVRK":"Tall white ceramic vase","B0CSSVRCWK":"Hand-forged decorative accent",
  "B0CLSY54SD":"12-light black wagon wheel chandelier","B0D2Y8HJMR":"Simplihome Connaught sideboard","B0F13RH2CM":"White ceramic farmhouse lamp","B08BJD4Y9P":"Reclaimed pine 94\" dining table",
  "B0FYV1Q29S":"Gold bamboo framed wall art","B0FQJN4YMR":"Textured gold framed art","B0H242BWFB":"Fall pillow covers, set of 2","B0H6Q8DBSP":"Brass arc reading lamp","B0GWJ5RPG9":"Vintage gold framed tree art",
@@ -214,6 +214,7 @@ P.update({"B07R65ZJMR":"SEOL 36 in 6-light iron candle chandelier, matte black",
 # 2026-12-09
 P.update({"B0FXGL2JTP":"EVERGRACEHOME stonewashed cotton quilt set, mocha brown"})
 BIG.add("B0FXGL2JTP")
+BIG.add("B0H45DMVZ7")
 # Creator Connections campaign params, appended to product links so the campaign bonus applies (tag is still set per section).
 CC = {"B0FJS3ZNHK": ("amzn1.campaign.2DBWJ5GDAF2XY", "amzn1.campaign.2DBWJ5GDAF2XY_1796763494918"),
       "B0FXGL2JTP": ("amzn1.campaign.AZ23R0RKA6YA", "amzn1.campaign.AZ23R0RKA6YA_1796763595524"),

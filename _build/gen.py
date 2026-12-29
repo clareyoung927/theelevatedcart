@@ -30,6 +30,7 @@ def items_of(asins): return [(P[a], plink(a), a) for a in asins if a not in UNAV
 
 # alt text for local (non-room) images
 LOCAL_ALT = {
+ "nancy-meyers-bedroom-look": "Warm cream bedroom with a curved wood and linen bed, ivory bedding and a faded blue quilt, a woven seagrass bench, and a dark walnut nine-drawer dresser with a ceramic lamp and round wood mirror",
  "amazon-lamps-pottery-barn-look": "Six lit table lamps in oak cubbies: a blue gray ceramic urn, a white patterned globe, a travertine column, a glass and brass cylinder, a slim black candlestick and a black open oval",
  "entryway-drop-zone": "Entryway drop zone with a wood bench, shoes tucked underneath, wall hooks with coats and bags, and labeled woven baskets on a shelf above",
  "neutral-winter-mantel": "Neutral winter mantel with a large landscape painting, cream candlesticks, a rustic wood beam and a basket of firewood beside a white fireplace",
@@ -112,7 +113,7 @@ for _s in ("christmas-coffee-table-decor", "christmas-entryway-table-decor", "ch
 GUIDE_GROUPS = ["Living Room", "Dining & Kitchen", "Bedroom", "Entryway", "Holiday"]
 GUIDE_SUB = {"art-above-sofa": "Art & Walls", "rug-size-guide": "Rugs", "coffee-table-formula": "Coffee Tables", "throw-pillow-formula": "Pillows",
              "layered-neutral-bed": "Bedding", "nightstand-styling": "Nightstands", "dining-chandelier-size": "Lighting", "sideboard-styling": "Sideboards & Buffets",
-             "entryway-drop-zone": "Drop Zones", "guest-bedroom-ideas": "Guest Rooms", "small-living-room-ideas": "Small Spaces", "small-space-lighting": "Lighting", "amazon-lamps-that-look-like-pottery-barn": "Lighting"}
+             "entryway-drop-zone": "Drop Zones", "guest-bedroom-ideas": "Guest Rooms", "small-living-room-ideas": "Small Spaces", "small-space-lighting": "Lighting", "nancy-meyers-bedroom-look": "Bedroom Furniture", "amazon-lamps-that-look-like-pottery-barn": "Lighting"}
 for g in GUIDES:
     img, alt = imginfo(g[4])
     guides.append(dict(slug=g[0], title=g[1], cat=g[2], hol=g[3], img=img, alt=alt, dek=g[5], body=g[6],

@@ -1,5 +1,10 @@
 # AEO content: quick answer + FAQs per guide slug
 GUIDE_SEO = {
+"amazon-lamps-that-look-like-pottery-barn": ("Which Amazon lamps look like Pottery Barn?",
+ "Six good matches are a blue gray ceramic urn lamp (Faris look), an antique white ceramic globe lamp (Mccoy), a travertine column lamp (Marlo), a glass and brass pair (Dalton), a slim black candlestick lamp (Remington) and a black open oval lamp (Jasia).",
+ [("How tall should a lamp be next to a sofa?","Tall enough that the bottom of the shade sits near eye level when you are seated, so you never look straight at the bulb."),
+  ("Do table lamps in a living room need to match?","No. Repeat one detail, such as a white shade or a brass finish, and let the bases differ for a collected look."),
+  ("Are these lamps made by Pottery Barn?","No. They are sold on Amazon by other brands and have a similar look. Each comparison page lists what is the same and what is different.")]),
 "small-living-room-ideas": ("How do you make a small living room look bigger?",
  "Use a rug large enough for the front legs of every seat, pull the sofa a few inches off the wall, add three light sources at different heights, keep 14 to 18 inches between the sofa and coffee table, and place a tall mirror near a window.",
  [("What size coffee table works in a small living room?","Look for one about two-thirds the length of your sofa, with 14 to 18 inches of space around it. Nesting tables give you flexibility when guests come over."),

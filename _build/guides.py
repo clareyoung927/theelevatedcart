@@ -96,4 +96,15 @@ GUIDES = [
 <h2>A cordless lamp</h2><p>Perfect for a bookshelf or console with no outlet nearby.</p>
 <h2>How many you need</h2><p>Aim for three light sources in a living room, at three different heights. Warm white bulbs (2700K) keep it cozy.</p>""",
 ["B0BGLDF1KQ","B0GGBR4TZG","B06XVSZVN1","B07TR3N7ZW","B0DG9SQ8N1","B0CH6LK53Y"],None),
+("amazon-lamps-that-look-like-pottery-barn","6 Amazon Lamps That Look Like Pottery Barn","Living Room",None,"img:amazon-lamps-pottery-barn-look","Ceramic, travertine, glass and black metal, with a side-by-side for every one.",
+"""<p>A good lamp does more for a room than almost anything else you can set on a table. These six Amazon lamps have the ceramic, stone, glass and black metal looks we love at Pottery Barn, and each one has its own side-by-side comparison.</p>
+<h2>1. The weathered ceramic urn</h2><p>The Qatiby lamp has a round ceramic base in a chalky blue gray and a light linen shade. It is 18 inches tall, a good size for a sideboard or end table. It brings to mind the Pottery Barn Faris. <a href="/dupes/pottery-barn-faris-ceramic-table-lamp-dupe/">See the side-by-side</a>.</p>
+<h2>2. The antique white globe</h2><p>This small Ashley lamp has a round ceramic base with a raised pattern and a drum shade. Pottery Barn's Mccoy is smooth, so choose this one if you like more texture. <a href="/dupes/pottery-barn-mccoy-ceramic-globe-table-lamp-dupe/">See the side-by-side</a>.</p>
+<h2>3. The travertine column</h2><p>Natural stone with a tapered linen shade, in the spirit of the Pottery Barn Marlo. At 15.7 inches it is the smallest here, so it suits a nightstand or bookshelf. <a href="/dupes/pottery-barn-marlo-small-travertine-table-lamp-dupe/">See the side-by-side</a>.</p>
+<h2>4. The glass and brass pair</h2><p>The Safavieh Anders lamps come as a set of two, 22.25 inches tall, with the same clear cylinder and warm brass look as the Pottery Barn Dalton. Bulbs are not included. <a href="/dupes/pottery-barn-dalton-recycled-glass-table-lamp-dupe/">See the side-by-side</a>.</p>
+<h2>5. The slim black candlestick</h2><p>The Safavieh Nysa is 21 inches tall with a tapered white shade, like a shorter Pottery Barn Remington. The narrow base leaves room on a small table. <a href="/dupes/pottery-barn-remington-iron-table-lamp-dupe/">See the side-by-side</a>.</p>
+<h2>6. The sculptural black oval</h2><p>The Safavieh Verne has an open, uneven loop for a base, much like the Pottery Barn Jasia. It is 24 inches tall. It had very few reviews when we checked, so look at recent buyer photos first. <a href="/dupes/pottery-barn-jasia-metal-table-lamp-dupe/">See the side-by-side</a>.</p>
+<h2>How to pick the right size</h2><p>Beside a sofa, the bottom of the shade should sit near eye level when you are seated. On a nightstand, aim for shoulder to chin height when you are sitting up in bed.</p>
+<h2>How to mix them</h2><p>Lamps in one room do not have to match. Repeat one thing, like a white shade or a touch of brass, and let the bases differ.</p>""",
+["B0FXGCK77F","B09BDGBV43","B0HJ7C5NVQ","B0FDLCZMGY","B0DG9SQ8N1","B0D9CKW4CB"],None),
 ]

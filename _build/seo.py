@@ -1,5 +1,10 @@
 # AEO content: quick answer + FAQs per guide slug
 GUIDE_SEO = {
+"amazon-nightstands-that-look-like-pottery-barn": ("Which Amazon nightstands look like Pottery Barn?",
+ "Two close looks are the Huuger walnut nightstand with brass knobs (Chris Loves Julia look) and the Eyely woven rattan nightstand (Malibu look). The Montauk, the Simplihome Amherst and a light oak set of two have a similar warm, traditional style.",
+ [("How tall should a nightstand be?","About level with the top of your mattress, or within a couple of inches of it."),
+  ("Do nightstands have to match?","No. Keep the heights close and repeat one detail, such as the wood tone or the lamps, and two different nightstands will look planned."),
+  ("Are these nightstands made by Pottery Barn?","No. They are sold on Amazon by other brands and have a similar look.")]),
 "nancy-meyers-bedroom": ("How do you get a Nancy Meyers bedroom?",
  "Start with a curved upholstered bed, add one dark wood dresser, then bring in a woven bench, a ceramic lamp and a round wood mirror. Keep the bedding and curtains creamy and add one soft blue layer.",
  [("What colors work in a Nancy Meyers bedroom?","Creamy whites, warm wood tones and one quiet color, such as dusty blue. Keep the contrast soft."),

@@ -226,3 +226,6 @@ P.update({"B0FJS3ZNHK":"Bedsure waffle duvet cover set, white"})
 P.update({"B0DJSSN761":"Bedsure muslin duvet cover set, linen","B0FXGHV2VV":"EverGrace cotton gauze matelasse coverlet set, dusty blue","B0862F2FS2":"FREELOVE 5 in brushed gold round tray","B0H38PBPSW":"Sylve handled ceramic vase","B0F9PBGVQT":"AMOAMI thin chenille bath mat, beige"})
 CC.update({"B0DJSSN761":("amzn1.campaign.2GOP4NVVPXCZM",""),"B0FXGHV2VV":("amzn1.campaign.1UIIHHQJCSXRK",""),"B0862F2FS2":("amzn1.campaign.3QVBOKC0Q8JHB",""),"B0H38PBPSW":("amzn1.campaign.1EPCEM57YJ31P",""),"B0F9PBGVQT":("amzn1.campaign.7DPWDOAF5C6U","")})
 BIG.add("B0H45DMVZ7")
+
+# 2026-12-29 pins for Jan 6 to 8, 2027
+P.update({"B0H6M7XKY9":"Solid wood floor mirror, 65 x 24","B0F9WGN1ZK":"Two-drawer end table with bobbin legs, walnut","B0DM9CKW4M":"Slipcovered dining chairs, set of 2","B0HTSWSR7H":"Solid wood spindle bed, queen","B0GJ54CDPM":"Tufted ottoman coffee table, ivory","B0GTZ18F14":"Marble column table lamp, linen shade","B0G443WDHW":"Farmhouse 6-drawer dresser"})

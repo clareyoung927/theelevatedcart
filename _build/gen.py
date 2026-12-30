@@ -30,6 +30,7 @@ def items_of(asins): return [(P[a], plink(a), a) for a in asins if a not in UNAV
 
 # alt text for local (non-room) images
 LOCAL_ALT = {
+ "nancy-meyers-lamps-living-room": "Cozy living room at dusk with dark blue-green walls and three glowing table lamps: a blue and white ginger jar, a white urn and a textured lamp with a wide linen shade",
  "amazon-console-tables-pottery-barn-look": "Four wood console tables in cream wall niches: light pine with two shelves, honey brown with black knobs, light oak with fluted drawers and warm wood with turned legs",
  "amazon-nightstands-pottery-barn-look": "Five nightstands in cream wall niches: dark walnut with brass knobs, woven rattan with open shelves, rustic wood with black cup pulls, honey wood with a shelf and light oak with a cubby",
  "nancy-meyers-bedroom": "Warm traditional bedroom with an arched wood and linen bed, a dusty blue quilt, a woven seagrass bench and a walnut nine-drawer dresser topped with a ceramic lamp and white hydrangeas under a round wood mirror",
@@ -115,7 +116,7 @@ for _s in ("christmas-coffee-table-decor", "christmas-entryway-table-decor", "ch
 GUIDE_GROUPS = ["Living Room", "Dining & Kitchen", "Bedroom", "Entryway", "Holiday"]
 GUIDE_SUB = {"art-above-sofa": "Art & Walls", "rug-size-guide": "Rugs", "coffee-table-formula": "Coffee Tables", "throw-pillow-formula": "Pillows",
              "layered-neutral-bed": "Bedding", "nightstand-styling": "Nightstands", "dining-chandelier-size": "Lighting", "sideboard-styling": "Sideboards & Buffets",
-             "entryway-drop-zone": "Drop Zones", "guest-bedroom-ideas": "Guest Rooms", "small-living-room-ideas": "Small Spaces", "small-space-lighting": "Lighting", "amazon-console-tables-that-look-like-pottery-barn": "Console tables", "amazon-nightstands-that-look-like-pottery-barn": "Nightstands", "nancy-meyers-bedroom": "Bedroom Furniture", "amazon-lamps-that-look-like-pottery-barn": "Lighting"}
+             "entryway-drop-zone": "Drop Zones", "guest-bedroom-ideas": "Guest Rooms", "small-living-room-ideas": "Small Spaces", "small-space-lighting": "Lighting", "nancy-meyers-lamps": "Lighting", "amazon-console-tables-that-look-like-pottery-barn": "Console tables", "amazon-nightstands-that-look-like-pottery-barn": "Nightstands", "nancy-meyers-bedroom": "Bedroom Furniture", "amazon-lamps-that-look-like-pottery-barn": "Lighting"}
 for g in GUIDES:
     img, alt = imginfo(g[4])
     guides.append(dict(slug=g[0], title=g[1], cat=g[2], hol=g[3], img=img, alt=alt, dek=g[5], body=g[6],

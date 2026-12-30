@@ -1,5 +1,11 @@
 # AEO content: quick answer + FAQs per guide slug
 GUIDE_SEO = {
+"nancy-meyers-lamps": ("What kind of lamps give a room the Nancy Meyers look?",
+ "Classic table lamps with warm light: a blue and white ginger jar lamp, a plain white ceramic urn lamp and a rustic textured lamp with a linen shade. Use three around the room at different heights instead of the ceiling light.",
+ [("How many lamps should a living room have?","Aim for three light sources at three different heights."),
+  ("Do living room lamps need to match?","No. Repeat one detail, such as white shades or brass, and mix the bases."),
+  ("What color light bulb feels cozy?","Warm white, around 2700K."),
+  ("Is this collection connected to Nancy Meyers?","No. It is inspired by the warm, classic style of the homes in Nancy Meyers movies. Nancy Meyers is not affiliated with The Elevated Cart and has not endorsed these lamps.")]),
 "amazon-console-tables-that-look-like-pottery-barn": ("Which Amazon console tables look like Pottery Barn?",
  "The closest match is the Montauk solid pine console in driftwood, which has a look similar to the Pottery Barn Benchwright. The VASAGLE 63 inch console in honey brown is a budget pick for the same look. A fluted light oak console and a Merax console with turned legs have a similar warm style.",
  [("How long are these console tables?","The Merax is 42 inches, the fluted console is 47 inches, the Montauk is 48 inches and the VASAGLE is 63 inches."),

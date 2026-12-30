@@ -30,6 +30,10 @@ def items_of(asins): return [(P[a], plink(a), a) for a in asins if a not in UNAV
 
 # alt text for local (non-room) images
 LOCAL_ALT = {
+ "nancy-meyers-rugs": "Cream kitchen with a red, navy and cream traditional rug on worn wood floors beside a faded blue island with rush seat stools, open shelves of white dishes and tall windows onto a garden",
+ "how-to-hang-curtains": "Bay window with plum and oatmeal striped linen curtains hung from a brass rod close to the crown molding, the hems touching old wood floors, with a moss green velvet chair in front",
+ "how-to-style-bookshelves": "Deep teal built-in bookshelves with rust, cream, green and navy books, a stoneware jug, a small leaning landscape painting, a brass bowl, a trailing plant and one empty shelf",
+ "gallery-wall-layout": "Seven mismatched framed pictures laid out on pale wood floorboards, with a tape measure, a pencil, picture hooks, blue tape and the toes of red wool socks at the bottom edge",
  "style-around-a-tv": "White living room wall with a TV above a light oak cane-front cabinet, a clear vase of tall green branches on the left, three small framed paintings and a white lamp with a blue striped shade on the right, and a lidded woven basket on the floor",
  "cozy-reading-corner": "Hand holding a speckled stoneware mug of tea over a chunky cream knit blanket and an open book, beside a rainy window with a warm lamp in the background",
  "nancy-meyers-lamps-living-room": "Cozy living room at dusk with dark blue-green walls and three glowing table lamps: a blue and white ginger jar, a white urn and a textured lamp with a wide linen shade",
@@ -116,7 +120,7 @@ for _s in ("christmas-coffee-table-decor", "christmas-entryway-table-decor", "ch
            "kitchen-christmas-decor-ideas", "tree-base-styling", "winter-mantel"):
     GUIDE_MAIN[_s] = (_XL, "Shop my Christmas finds")
 GUIDE_GROUPS = ["Living Room", "Dining & Kitchen", "Bedroom", "Entryway", "Holiday"]
-GUIDE_SUB = {"style-around-a-tv": "TV Stands", "cozy-reading-corner": "Reading Nooks", "art-above-sofa": "Art & Walls", "rug-size-guide": "Rugs", "coffee-table-formula": "Coffee Tables", "throw-pillow-formula": "Pillows",
+GUIDE_SUB = {"nancy-meyers-rugs": "Rugs", "how-to-hang-curtains": "Curtains", "how-to-style-bookshelves": "Bookshelves", "gallery-wall-layout": "Art & Walls", "style-around-a-tv": "TV Stands", "cozy-reading-corner": "Reading Nooks", "art-above-sofa": "Art & Walls", "rug-size-guide": "Rugs", "coffee-table-formula": "Coffee Tables", "throw-pillow-formula": "Pillows",
              "layered-neutral-bed": "Bedding", "nightstand-styling": "Nightstands", "dining-chandelier-size": "Lighting", "sideboard-styling": "Sideboards & Buffets",
              "entryway-drop-zone": "Drop Zones", "guest-bedroom-ideas": "Guest Rooms", "small-living-room-ideas": "Small Spaces", "small-space-lighting": "Lighting", "nancy-meyers-lamps": "Lighting", "amazon-console-tables-that-look-like-pottery-barn": "Console tables", "amazon-nightstands-that-look-like-pottery-barn": "Nightstands", "nancy-meyers-bedroom": "Bedroom Furniture", "amazon-lamps-that-look-like-pottery-barn": "Lighting"}
 for g in GUIDES:

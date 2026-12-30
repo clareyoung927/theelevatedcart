@@ -167,4 +167,49 @@ GUIDES = [
 <h2>If you only do one thing</h2><p>Fix the light. A comfortable chair in a dark corner never gets used.</p>
 <p>Short on space? See <a href="/guides/small-living-room-ideas/">Small Living Room Ideas</a> and <a href="/guides/small-space-lighting/">small space lighting</a>.</p>""",
 ["B0FHVM77WQ","B06XVSZVN1","B0F9WGN1ZK","B0CN8ZL7JS","B0F42DJ5RD","B0BCKSFQWK"],None),
+("nancy-meyers-rugs","Nancy Meyers Rugs: 5 Amazon Rugs With That Collected Look","Living Room",None,"img:nancy-meyers-rugs","Old-looking, a little faded and never too matchy. Even in the kitchen.",
+"""<p>The rooms in Nancy Meyers movies feel like someone has lived there for years, and the rugs are a big part of that. They look traditional, softly worn and easy to live with. Here are five Amazon rugs with that feeling. The red one is in our picture. Only the rugs are linked here. The kitchen is there to set the mood.</p>
+<h2>1. The red one that makes the room</h2><p>Brick red, navy and cream with a big center medallion. It wakes up a cream kitchen, and it hides crumbs far better than a pale rug. This one is washable, which matters if yours is going near a stove.</p>
+<h2>2. The soft gray and ivory one</h2><p>The Magnolia Home Gigi rug has a faded, traditional pattern in cool, quiet colors. Pick it when your sofa or curtains already have a pattern.</p>
+<h2>3. The sand and dark gray one</h2><p>The Loloi Darby gives you a vintage-look pattern in neutrals. It is the easiest of the five to put under a dining table or in a living room with a lot of wood.</p>
+<h2>4. The warm, faded one</h2><p>The Safavieh Hazel is a soft, sunbaked tan with a worn-in pattern. Try it with white slipcovers and pale blue.</p>
+<h2>5. The natural one</h2><p>A hand-woven jute and cotton rug keeps things casual. Use it alone, or put it under a smaller patterned rug. See <a href="/guides/how-to-layer-rugs/">How to Layer Rugs</a>.</p>
+<h2>How to pick the right one</h2><p>If your room is mostly white or cream, choose the rug with the most color. If the room already has florals or stripes, choose a quiet one. A traditional pattern that looks slightly faded will feel older than one that looks bright and new.</p>
+<h2>Putting a big rug in the kitchen</h2><p>Leave a few inches of floor showing between the rug and the cabinets, check that the dishwasher and oven doors clear it, and always use a non-slip pad. Not sure about size? Start with <a href="/guides/rug-size-guide/">The Rug Size Guide</a>.</p>
+<p>For the rest of the look, see <a href="/guides/nancy-meyers-lamps/">Nancy Meyers Lamps</a> and the <a href="/guides/nancy-meyers-bedroom/">Nancy Meyers Bedroom</a>.</p>""",
+["B0H1L29HKW","B0CW4CYY2C","B0C4C3VPPL","B0F33N3J9W","B0B74T71ND"],None),
+("how-to-hang-curtains","How to Hang Curtains So the Room Looks Taller","Living Room",None,"img:how-to-hang-curtains","Higher, wider and just touching the floor.",
+"""<p>Most curtains are hung right on top of the window frame. It makes the window look small and the ceiling look low. Moving the rod costs nothing extra if you do it before you drill.</p>
+<h2>1. Go up</h2><p>Put the rod at least 4 to 6 inches above the window frame. If the ceiling is not much higher than that, go nearly all the way up and leave just enough room for the brackets.</p>
+<h2>2. Go wide</h2><p>Let the rod run 8 to 12 inches past the frame on each side. When the curtains are open they should sit mostly on the wall and not on the glass, so you keep the light and the window looks bigger.</p>
+<h2>3. Just kiss the floor</h2><p>The hem should touch the floor or stop within half an inch of it. Curtains that end at the sill or hover at the ankles are the quickest way to make a room look unfinished.</p>
+<h2>4. Buy enough fabric</h2><p>Add up the width of your panels. The total should be about twice the width of the space you are covering. One skinny panel on each side looks like an afterthought.</p>
+<h2>How to measure for length</h2><p>Decide on the rod height first, then measure from the rod to the floor. If you are using rings, measure from the bottom of the ring. Standard panels come in 84, 96 and 108 inches, and many rooms with 8-foot ceilings need the 96. If you are between sizes, buy longer and hem.</p>
+<h2>Test it before you drill</h2><p>Use painter's tape to mark the rod on the wall, then stand in the doorway and look. You will know right away if it should go higher.</p>
+<h2>If you only do one thing</h2><p>Raise the rod. You may need longer panels, but nothing else changes a window as much.</p>
+<p>Working with a small room? See <a href="/guides/small-living-room-ideas/">Small Living Room Ideas</a>.</p>""",
+["B0GQR4HYHR"],None),
+("how-to-style-bookshelves","How to Style Bookshelves So They Don't Look Messy","Living Room",None,"img:how-to-style-bookshelves","Same books, same shelves, much calmer.",
+"""<p>Messy shelves usually have the same three problems: too many small things, everything the same height and no empty space. You can fix all three with what you already own.</p>
+<h2>1. Take everything off</h2><p>All of it. It is much easier to add things back than to edit a full shelf. Wipe the shelves while they are empty.</p>
+<h2>2. Books go back first</h2><p>Put most of them upright and lay a few in short stacks of two to four. Group similar colors loosely, such as rusts together and blues together. It should look calm and not like a rainbow. Take off shiny dust jackets if the covers underneath are nicer.</p>
+<h2>3. Swap little things for big ones</h2><p>One large jug or bowl looks better than six small trinkets. If an object is smaller than your fist, put it on top of a stack of books or find it another home.</p>
+<h2>4. Lean one piece of art</h2><p>Stand a small framed picture against the back of a shelf and let a stack of books overlap the corner a bit. That little overlap is what makes it look relaxed.</p>
+<h2>5. Leave some of it empty</h2><p>Try to keep about a third of each shelf open. Empty space is what tells your eye the rest was put there on purpose.</p>
+<h2>6. Add one thing that is alive</h2><p>A trailing plant softens all the straight lines. If the shelf gets no light, a good faux one is fine.</p>
+<h2>Where does everything else go?</h2><p>Chargers, cards and kid stuff can live in a lidded box or a basket on the lowest shelf. Hide it, don't style it.</p>
+<h2>Check your work</h2><p>Take a photo with your phone. A crowded shelf is much easier to spot in a picture. If something bothers you, take one thing away before you add anything.</p>
+<p>Have a TV in the same wall? See <a href="/guides/style-around-a-tv/">How to Style Around a TV</a>.</p>""",
+["B0HB497V91","B07G1B6WT9","B0DZX91Q4H","B0GRNDLFKZ","B0FG7P9J3F","B0D3HF6GBJ","B0F8Q4KKZG"],None),
+("gallery-wall-layout","How to Plan a Gallery Wall (Start on the Floor)","Living Room",None,"img:gallery-wall-layout","Get it right on the floor and you will only make the holes you need.",
+"""<p>The gallery walls that look easy were usually planned on the floor first. It takes about half an hour and saves you from a wall full of extra holes.</p>
+<h2>1. Measure the wall, then tape the floor</h2><p>Mark a rectangle on the floor the same size as the space you want to fill. Above a sofa, aim for a group about two-thirds as wide as the sofa.</p>
+<h2>2. Put the biggest piece down first</h2><p>Place it a little off center. Right in the middle can look stiff.</p>
+<h2>3. Work outward</h2><p>Add the next biggest piece on the opposite side, then fill in with the small ones. Mix sizes and shapes, and try to include one oval or round frame.</p>
+<h2>4. Keep the gaps even</h2><p>Leave 2 to 3 inches between frames. The frames can all be different if the spacing is steady.</p>
+<h2>5. Take a photo</h2><p>Stand on a chair and take a picture from above. Move things around and take another one. Pick your favorite from the photos.</p>
+<h2>6. Trace, tape, then nail</h2><p>Trace each frame on paper, mark where the hook sits, and tape the paper to the wall with painter's tape. Nail through the paper, tear it off and hang the frame.</p>
+<h2>How high should it go?</h2><p>Treat the whole group as one big picture. The middle should land about 57 to 60 inches from the floor. Above a sofa, leave 6 to 8 inches between the sofa and the lowest frame. There is more in <a href="/guides/art-above-sofa/">How High to Hang Art Above a Sofa</a>.</p>
+<h2>What should you put in it?</h2><p>Mix something painted, something drawn, something from nature and something personal. One silly picture, like a portrait of the dog, keeps it from feeling like a hotel. Repeat one color at least three times so the group holds together.</p>""",
+["B08NWV85V2","B07GSBW1RK","B0DJQGG3XS","B0GRNDLFKZ","B0DDQFXRKP","B0B6YNG56P"],None),
 ]

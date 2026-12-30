@@ -1,5 +1,10 @@
 # AEO content: quick answer + FAQs per guide slug
 GUIDE_SEO = {
+"amazon-console-tables-that-look-like-pottery-barn": ("Which Amazon console tables look like Pottery Barn?",
+ "The closest match is the Montauk solid pine console in driftwood, which has a look similar to the Pottery Barn Benchwright. The VASAGLE 63 inch console in honey brown is a budget pick for the same look. A fluted light oak console and a Merax console with turned legs have a similar warm style.",
+ [("How long are these console tables?","The Merax is 42 inches, the fluted console is 47 inches, the Montauk is 48 inches and the VASAGLE is 63 inches."),
+  ("Which console table is best for a small entryway?","The Merax is the shortest of the four at 42 inches. Measure your wall and check that your front door can open fully."),
+  ("Are these console tables made by Pottery Barn?","No. They are sold on Amazon by other brands and have a similar look.")]),
 "amazon-nightstands-that-look-like-pottery-barn": ("Which Amazon nightstands look like Pottery Barn?",
  "Two close looks are the Huuger walnut nightstand with brass knobs (Chris Loves Julia look) and the Eyely woven rattan nightstand (Malibu look). The Montauk, the Simplihome Amherst and a light oak set of two have a similar warm, traditional style.",
  [("How tall should a nightstand be?","About level with the top of your mattress, or within a couple of inches of it."),

@@ -229,3 +229,4 @@ BIG.add("B0H45DMVZ7")
 
 # 2026-12-29 pins for Jan 6 to 8, 2027
 P.update({"B0H6M7XKY9":"Solid wood floor mirror, 65 x 24","B0F9WGN1ZK":"Two-drawer end table with bobbin legs, walnut","B0DM9CKW4M":"Slipcovered dining chairs, set of 2","B0HTSWSR7H":"Solid wood spindle bed, queen","B0GJ54CDPM":"Tufted ottoman coffee table, ivory","B0GTZ18F14":"Marble column table lamp, linen shade","B0G443WDHW":"Farmhouse 6-drawer dresser"})
+BIG.update({"B0H6M7XKY9","B0DM9CKW4M","B0GTZ18F14"})

@@ -968,3 +968,43 @@ _OWN_PHOTOS = {
 for _d in DUPES:
     if _d["slug"] in _OWN_PHOTOS:
         _d["img"], _d["alt"] = _OWN_PHOTOS[_d["slug"]]
+
+# 2026-12-30 pin run for Jan 6 to 8, 2027. PB prices and specs checked on potterybarn.com 2026-12-30.
+# Amazon was not opened from the build machine: wording sticks to the listing title details Clare supplied and the official main photo.
+_dp("field-wood-floor-mirror", "Living Room", "Mirrors", "Pottery Barn Field Wood Floor Mirror", "$299 (24 x 48 in) to $699 (40 x 80 in)",
+  "B0H6M7XKY9", "", "Solid Wood Floor Mirror, 65 x 24 inches, Dark Brown",
+  "Pottery Barn Field Wood Floor Mirror Dupe on Amazon",
+  "Tall dark brown wood floor mirror with a stepped frame leaning on a blush pink plaster wall beside a cream boucle stool, reflecting a sunny window",
+  "A good Amazon look for less for the Pottery Barn Field Wood Floor Mirror is this 65 x 24 inch solid wood floor mirror. It has a similar layered, stepped wood frame and simple rectangle shape, in a dark brown finish instead of Pottery Barn's light wood.",
+  [("Shape","Rectangle","Rectangle"),("Frame","Layered wood frame","Layered solid wood frame"),("Finish","Light natural wood","Dark weathered brown"),("Size","24 x 48 or 40 x 80 inches","65 x 24 inches")],
+  ["Layered, stepped wood frame with real depth","Simple rectangle with square corners","Tall shape that shows a full outfit"],
+  ["Dark brown, while Pottery Barn's frame is light wood","Falls between the two Pottery Barn sizes","Narrower than Pottery Barn's 40 inch wide floor mirror"],
+  ["Lean it across from or beside a window so it reflects daylight.","Secure any leaning mirror to the wall, especially with kids or pets at home.","Let the dark frame repeat once more in the room, like a wood stool or side table."],
+  [("Is there a dupe for the Pottery Barn Field Wood floor mirror?","This 65 x 24 inch solid wood floor mirror has a similar layered frame and rectangle shape in a darker brown finish."),("Is the Amazon mirror the same color?","No. Pottery Barn's frame is a light natural wood and the Amazon mirror is dark brown."),("How tall should a full length mirror be?","About 60 inches or taller works for most people when the mirror leans or stands on the floor.")])
+DUPES[-1]["img"] = "dupe-solid-wood-floor-mirror"; DUPES[-1]["checked"] = "December 2026"
+
+_dp("comfort-roll-slipcovered-dining-chair", "Dining & Kitchen", "Dining Chairs", "Pottery Barn PB Comfort Roll Slipcovered Dining Chair", "$449 to $859 each",
+  "B0DM9CKW4M", "", "Slipcovered Dining Chairs, White, Set of 2",
+  "Pottery Barn Comfort Roll Slipcovered Dining Chair Dupe on Amazon",
+  "Two white slipcovered dining chairs with rolled backs and floor-length skirts at a dark wood table with a bowl of lemons in an olive green paneled dining room",
+  "A great Amazon look for less for the PB Comfort Roll Slipcovered Dining Chair is this set of 2 white slipcovered dining chairs. They have a similar tall back that rolls at the top and a full skirt to the floor, and you get two chairs instead of one.",
+  [("Back","Tall with a rolled top","Tall with a rolled top"),("Skirt","Full length","Full length"),("Color","85 fabric and color options","White"),("Size","21.5 w x 29 d x 41 h inches","See the listing"),("Sold as","One chair","Set of 2")],
+  ["Tall back that rolls over at the top","Straight skirt that hides the legs","Soft, tailored slipcovered look"],
+  ["Far fewer fabric and color choices","Pottery Barn lists a kiln-dried solid wood frame and memory foam seat, so compare the materials on the Amazon listing","Check the listing for how to clean the covers"],
+  ["Use a pair at the ends of the table with wood chairs along the sides.","Allow about 24 inches of table width per person.","Pair white slipcovers with a dark wood table for contrast."],
+  [("What is a dupe for the Pottery Barn Comfort Roll dining chair?","This set of 2 white slipcovered dining chairs has a similar rolled back and floor-length skirt."),("Does the Amazon price cover one chair or two?","The Amazon listing is a set of 2. Pottery Barn sells its chair individually."),("Are white slipcovered chairs practical for everyday use?","They can be if the covers are washable, so check the care instructions on the listing before you buy.")])
+DUPES[-1]["img"] = "dupe-slipcovered-dining-chairs"; DUPES[-1]["checked"] = "December 2026"
+
+_dp("marlo-stone-table-lamp", "Living Room", "Table Lamps", "Pottery Barn Marlo Table Lamp (27\")", "$299 to $399",
+  "B0GTZ18F14", "", "Marble Column Table Lamp with Linen Shade",
+  "Pottery Barn Marlo Table Lamp Dupe on Amazon",
+  "Lit table lamp with a round beige-brown stone column base, brass neck and wide off-white shade on a glossy deep red console against a charcoal wall",
+  "A great Amazon look for less for the 27 inch Pottery Barn Marlo Table Lamp is this marble column table lamp. It has a similar stone column, brass neck and wide tapered shade, in a warm beige-brown stone.",
+  [("Base","Stone column with a rounded top","Straight round marble column"),("Finish","White marble, travertine and other stones","Beige-brown marble"),("Shade","Tapered, white or sand","Tapered, off-white linen"),("Height","26.5 inches","See the listing")],
+  ["Simple stone column with natural variation","Brass neck between the base and shade","Wide tapered shade that casts a warm glow"],
+  ["Straight sides and a flat top, while the Marlo is softly rounded","One stone color instead of several","Only a few reviews so far"],
+  ["Set it where the bottom of the shade is about eye level when you sit.","Use a warm white bulb around 2700K to bring out the stone.","Keep the surface around it simple so the stone stands out."],
+  [("Is there a dupe for the Pottery Barn Marlo table lamp?","This marble column lamp has a similar stone column, brass neck and tapered shade."),("Is the Amazon lamp white marble?","No. The stone is a warm beige-brown with natural veining."),("Is there a smaller option?","Yes. See our page on the 19 inch Marlo Small Table Lamp for a compact travertine lamp.")])
+DUPES[-1]["img"] = "dupe-marble-column-table-lamp"; DUPES[-1]["checked"] = "December 2026"
+for _d in DUPES[-3:]:
+    _d["cs"] = [(_d["cat"], _d["sub"])] + DUPE_ALSO.get(_d["slug"], [])

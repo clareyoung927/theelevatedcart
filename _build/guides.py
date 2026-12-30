@@ -86,6 +86,15 @@ GUIDES = [
 <h2>6. There's no mirror</h2><p>Set a tall mirror across from or beside a window. It doubles the daylight and reads like another opening in the wall.</p>
 <h2>Where to start</h2><p>Fix the rug and the lighting first. Those two change the room most, even if the furniture stays the same.</p>""",
 ["B0FHHB3ZNN","B0F6YD9Y22","B0GLGM4DLX","B0DQ82R8TL","B0DJVV3GMP","B06XVSZVN1"],None),
+("nancy-meyers-bedroom","Nancy Meyers Bedroom: Get the Look With Amazon Finds","Bedroom",None,"img:nancy-meyers-bedroom","A curved bed, a walnut dresser, woven texture and one soft blue layer.",
+"""<p>The bedrooms in Nancy Meyers movies feel warm, lived in and never too matched. This one gets the look with a curved bed, dark wood, natural texture and a soft blue layer, all with pieces from Amazon.</p>
+<h2>1. Start with a curved bed</h2><p>The Merax king bed has an arched wood frame around linen panels, with a footboard to match. It is the piece that makes the room feel traditional. <a href="/dupes/pottery-barn-vintners-upholstered-bed-dupe/">See how it compares with the Pottery Barn Vintners</a>.</p>
+<h2>2. Add one dark wood piece</h2><p>This 63 inch walnut dresser has nine framed drawers and small brass knobs. The deep brown picks up the trim on the bed without being a matching set.</p>
+<h2>3. Bring in something woven</h2><p>A seagrass bench at the foot of the bed keeps all that wood and linen from feeling formal. This one is 40 inches wide, so it will look small beside a king bed. <a href="/dupes/pottery-barn-malibu-woven-backless-bench-dupe/">See how it compares with the Pottery Barn Malibu</a>.</p>
+<h2>4. Use a lamp, not the overhead light</h2><p>A 25 inch ceramic lamp with a linen shade gives the dresser a soft glow in the evening. The textured finish looks collected instead of brand new.</p>
+<h2>5. Hang a simple round mirror</h2><p>The natural wood frame lightens the dark dresser below it. It is 24 inches across, so hang it off center beside the lamp. <a href="/dupes/pottery-barn-field-wood-round-mirror-dupe/">See how it compares with the Pottery Barn Field mirror</a>.</p>
+<h2>6. Finish with soft layers</h2><p>Keep the sheets and curtains light, then fold a dusty blue coverlet across the bed. Add a faded, bordered rug and a bunch of white hydrangeas. The coverlet, curtains, rug and flowers in our list are similar to the ones pictured, not exact matches.</p>""",
+["B0HKN9NMMC","B0H45DMVZ7","B0HHMLRN5V","B0G2RDFYBG","B0FLXQ538S","B0FXGHV2VV","B0GQR4HYHR","B0CW4CYY2C","B0G64H6YT1"],None),
 ("small-space-lighting","Small-Space Lighting: 6 Lights That Save Room","Living Room",None,"room:2","No room for a side table? Put the light somewhere else.",
 """<p>Lamps make a room feel finished, but most of them need a table to stand on. In a small space, these are the ways around that.</p>
 <h2>Plug-in swing arm sconces</h2><p>They hang on the wall, plug into a regular outlet and swing out when you want to read. Good beside a sofa or a bed, and no electrician needed.</p>

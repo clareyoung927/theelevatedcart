@@ -6,6 +6,7 @@ PHOTO = "https://www.amazon.com/shop/thecareermo0c/photo/amzn1.shoppablemedia.v1
 
 # short product names keyed by ASIN
 P = {
+"B0H45DMVZ7":"ACCOHOHO 63 in 9-drawer dresser, walnut",
  "B0GTMQQFYZ":"Oversized modular cloud sectional, beige","B0C4C3VPPL":"Loloi Darby rug, sand and dark gray","B0H9XJPPK9":"Round light oak coffee table","B0G8H85L4T":"Stone-look table lamps, set of 2","B07GSBW1RK":"Kate and Laurel gold frame set of 3","B0DBM3BJL6":"Half-round rattan pendant",
  "B0897VQ1LD":"Safavieh Kazumi rattan accent chair","B07MGKF9WB":"Chinoiserie ceramic urn","B0GS1CBJR1":"88\" slipcovered down-filled sofa","B07BF3F6B6":"Ginger jar table lamp","B09FFMWXKG":"Henn&Hart rectangular coffee table","B0D9T475X9":"Blue floral pillow cover",
  "B08Z8HVLFL":"Safavieh Metro wool rug, beige","B0H5CKFVYT":"89\" farmhouse fabric sofa","B0B9S3LNCQ":"Boucle swivel barrel chair","B0F6YD9Y22":"Round nesting coffee tables, set of 2","B07TR3N7ZW":"Gold arc floor lamp","B0DK525FFP":"Black boho lumbar pillow covers",
@@ -224,3 +225,4 @@ P.update({"B0FJS3ZNHK":"Bedsure waffle duvet cover set, white"})
 # 2026-12-11 Guest Suite Edit (Clare's storefront list 3Q8OVBQ5Y4QVA)
 P.update({"B0DJSSN761":"Bedsure muslin duvet cover set, linen","B0FXGHV2VV":"EverGrace cotton gauze matelasse coverlet set, dusty blue","B0862F2FS2":"FREELOVE 5 in brushed gold round tray","B0H38PBPSW":"Sylve handled ceramic vase","B0F9PBGVQT":"AMOAMI thin chenille bath mat, beige"})
 CC.update({"B0DJSSN761":("amzn1.campaign.2GOP4NVVPXCZM",""),"B0FXGHV2VV":("amzn1.campaign.1UIIHHQJCSXRK",""),"B0862F2FS2":("amzn1.campaign.3QVBOKC0Q8JHB",""),"B0H38PBPSW":("amzn1.campaign.1EPCEM57YJ31P",""),"B0F9PBGVQT":("amzn1.campaign.7DPWDOAF5C6U","")})
+BIG.add("B0H45DMVZ7")

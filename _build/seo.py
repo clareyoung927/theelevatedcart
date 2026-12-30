@@ -1,5 +1,10 @@
 # AEO content: quick answer + FAQs per guide slug
 GUIDE_SEO = {
+"nancy-meyers-bedroom": ("How do you get a Nancy Meyers bedroom?",
+ "Start with a curved upholstered bed, add one dark wood dresser, then bring in a woven bench, a ceramic lamp and a round wood mirror. Keep the bedding and curtains creamy and add one soft blue layer.",
+ [("What colors work in a Nancy Meyers bedroom?","Creamy whites, warm wood tones and one quiet color, such as dusty blue. Keep the contrast soft."),
+  ("Does the bedroom furniture need to match?","No. Repeat one wood tone or finish and let the shapes and textures differ so the room feels collected."),
+  ("Is this furniture from a Nancy Meyers movie?","No. These are Amazon pieces chosen for a similar warm, traditional feel.")]),
 "amazon-lamps-that-look-like-pottery-barn": ("Which Amazon lamps look like Pottery Barn?",
  "Six good matches are a blue gray ceramic urn lamp (Faris look), an antique white ceramic globe lamp (Mccoy), a travertine column lamp (Marlo), a glass and brass pair (Dalton), a slim black candlestick lamp (Remington) and a black open oval lamp (Jasia).",
  [("How tall should a lamp be next to a sofa?","Tall enough that the bottom of the shade sits near eye level when you are seated, so you never look straight at the bulb."),

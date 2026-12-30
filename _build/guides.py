@@ -145,4 +145,26 @@ GUIDES = [
 <h2>How to pick the right size</h2><p>Beside a sofa, the bottom of the shade should sit near eye level when you are seated. On a nightstand, aim for shoulder to chin height when you are sitting up in bed.</p>
 <h2>How to mix them</h2><p>Lamps in one room do not have to match. Repeat one thing, like a white shade or a touch of brass, and let the bases differ.</p>""",
 ["B0FXGCK77F","B09BDGBV43","B0HJ7C5NVQ","B0FDLCZMGY","B0DG9SQ8N1","B0D9CKW4CB"],None),
+("style-around-a-tv","How to Style Around a TV","Living Room",None,"img:style-around-a-tv","Five simple moves that make a TV wall look like the rest of the room.",
+"""<p>A TV is a big dark rectangle, and that is why it takes over a wall. You do not need to hide it. You need to give your eye a few other places to land. These five moves do it.</p>
+<h2>1. Go taller than the bottom of the screen</h2><p>Set a vase of branches at one end of the cabinet and let them reach past the lower edge of the TV. That overlap softens the hard corner and makes the screen look like part of the arrangement.</p>
+<h2>2. Hang art close to the TV</h2><p>Group two or three frames on one side, about 2 to 4 inches apart, so the art and the screen read as one gallery instead of two separate things. Mix the frame colors and keep the pieces smaller than the TV.</p>
+<h2>3. Balance it with one big lamp</h2><p>Put a large table lamp on the opposite end from the branches. A lamp gives the wall some height, and soft light near the screen is easier on your eyes at night than a dark room.</p>
+<h2>4. Keep the middle low</h2><p>Under the screen, use a short stack of books with one small object on top. Anything taller blocks the picture or the remote signal.</p>
+<h2>5. Give the cords a home</h2><p>A lidded basket beside the cabinet holds chargers, controllers and remotes. A paintable cord cover hides the wire that runs down the wall.</p>
+<h2>How big should the stand be?</h2><p>Choose a stand that is wider than the TV, with several inches showing on both sides. That extra width is where the lamp and the branches go. For height, the middle of the screen should sit near eye level when you are on the sofa.</p>
+<h2>If you only do one thing</h2><p>Add the lamp. One big lamp on one end changes the wall more than anything else here.</p>
+<p>Styling a dining room piece instead? See <a href="/guides/sideboard-styling/">How to Style a Sideboard</a>. Hanging art over the sofa? Read <a href="/guides/art-above-sofa/">How High to Hang Art Above a Sofa</a>.</p>""",
+["B0HQNPLHPN","B0F13RH2CM","B0GWJHM54G","B0DJQGG3XS","B0GRNDLFKZ","B0DZX91Q4H","B0GK6KC6YF"],None),
+("cozy-reading-corner","How to Make a Cozy Reading Corner","Living Room",None,"img:cozy-reading-corner","Five things, one corner and a chair you will never want to leave.",
+"""<p>A good reading corner is small. It needs about as much floor as one chair and a little table, so a bedroom corner, a window or the end of a living room all work.</p>
+<h2>1. A chair that hugs you</h2><p>Look for a deep seat, arms you can lean on and a soft fabric. A swivel chair is handy because you can turn toward the window by day and the lamp at night.</p>
+<h2>2. Light from behind your shoulder</h2><p>Place a floor or table lamp beside the chair and slightly behind you, so the light falls on the page and not in your eyes. The bottom of the shade should sit near eye level when you are seated.</p>
+<h2>3. A table you can reach</h2><p>Keep a small table within arm's reach, close to the same height as the chair's arm. It only has to hold a mug, a book and your glasses.</p>
+<h2>4. Two textures</h2><p>A chunky knit throw and one good pillow are enough. If everything is smooth, the corner looks nice but does not feel cozy.</p>
+<h2>5. A place for the pile</h2><p>Put a basket or a low shelf next to the chair for the books you are reading and the throw you are not using.</p>
+<h2>Make it feel like its own place</h2><p>Angle the chair a little instead of lining it up with the wall, and put a small rug under the front legs. Those two changes tell your eye this is a separate spot, even in a busy room.</p>
+<h2>If you only do one thing</h2><p>Fix the light. A comfortable chair in a dark corner never gets used.</p>
+<p>Short on space? See <a href="/guides/small-living-room-ideas/">Small Living Room Ideas</a> and <a href="/guides/small-space-lighting/">small space lighting</a>.</p>""",
+["B0FHVM77WQ","B06XVSZVN1","B0F9WGN1ZK","B0CN8ZL7JS","B0F42DJ5RD","B0BCKSFQWK"],None),
 ]

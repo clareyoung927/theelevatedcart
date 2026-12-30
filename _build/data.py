@@ -230,3 +230,7 @@ BIG.add("B0H45DMVZ7")
 # 2026-12-29 pins for Jan 6 to 8, 2027
 P.update({"B0H6M7XKY9":"Solid wood floor mirror, 65 x 24","B0F9WGN1ZK":"Two-drawer end table with bobbin legs, walnut","B0DM9CKW4M":"Slipcovered dining chairs, set of 2","B0HTSWSR7H":"Solid wood spindle bed, queen","B0GJ54CDPM":"Tufted ottoman coffee table, ivory","B0GTZ18F14":"Marble column table lamp, linen shade","B0G443WDHW":"Farmhouse 6-drawer dresser"})
 BIG.update({"B0H6M7XKY9","B0DM9CKW4M","B0GTZ18F14"})
+
+# 2026-12-30 idea pin guides for Jan 9 and 11, 2027 (both listings seen live and in stock by Clare 2026-12-30)
+P.update({"B0HQNPLHPN":"HULALA HOME 80 in black TV stand with arched glass doors","B0FHVM77WQ":"HULALA HOME black chenille swivel chair with pillow"})
+BIG.update({"B0HQNPLHPN","B0FHVM77WQ"})

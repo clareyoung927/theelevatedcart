@@ -212,4 +212,25 @@ GUIDES = [
 <h2>How high should it go?</h2><p>Treat the whole group as one big picture. The middle should land about 57 to 60 inches from the floor. Above a sofa, leave 6 to 8 inches between the sofa and the lowest frame. There is more in <a href="/guides/art-above-sofa/">How High to Hang Art Above a Sofa</a>.</p>
 <h2>What should you put in it?</h2><p>Mix something painted, something drawn, something from nature and something personal. One silly picture, like a portrait of the dog, keeps it from feeling like a hotel. Repeat one color at least three times so the group holds together.</p>""",
 ["B08NWV85V2","B07GSBW1RK","B0DJQGG3XS","B0GRNDLFKZ","B0DDQFXRKP","B0B6YNG56P"],None),
+("mix-wood-tones","How to Mix Wood Tones Without It Looking Like an Accident","Living Room",None,"img:mix-wood-tones","They don't have to match. They just need something in common.",
+"""<p>A room where every piece of wood matches can feel like a showroom. Mixing looks better and it is easier on your budget, because you can keep what you have. A few simple rules keep it from looking random.</p>
+<h2>1. Start with the wood you can't change</h2><p>That is usually the floor, sometimes the beams or the kitchen cabinets. It is your main tone, and everything else has to get along with it.</p>
+<h2>2. Match the undertone</h2><p>Look past light and dark. Is the wood golden or reddish, or is it gray or beige? Warm woods sit easily together even when one is pale oak and one is dark walnut. If you can't tell, lay a sheet of white paper beside it.</p>
+<h2>3. Stop at three</h2><p>Two or three tones look collected. Five looks like a storage unit. If you have more, paint one piece or cover one with a cloth.</p>
+<h2>4. Use each tone at least twice</h2><p>One dark chair on its own looks lost. Add a dark picture frame or a wooden bowl across the room and it looks planned.</p>
+<h2>5. Make the difference obvious</h2><p>Two woods that almost match look like a mistake. Go clearly lighter or clearly darker.</p>
+<h2>6. Put a rug in between</h2><p>If your table and your floor are fighting, a rug gives your eye a break. It is the easiest fix on this list. For sizes, see <a href="/guides/rug-size-guide/">The Rug Size Guide</a>.</p>
+<h2>Test it first</h2><p>Bring home a sample, or take a drawer out of the piece you own and carry it into the room. Look at it in the morning and again at night with the lamps on.</p>""",
+["B0HDRPY4N4","B07G1B6WT9","B0B74T71ND","B0CW4CYY2C"],None),
+("white-sofa-with-kids","How to Have a White Sofa With Kids","Living Room",None,"img:white-sofa-with-kids","It can work. The cover matters more than the color.",
+"""<p>White sounds like a terrible idea with children in the house. A white sofa with a cover you can take off and wash can be easier than a dark one you can't clean at all.</p>
+<h2>1. Buy the cover, not the color</h2><p>Look for a slipcover that comes off completely, including the cushions. Then read the care label. Some covers are washable, some are dry clean only, and that one line matters more than anything else.</p>
+<h2>2. Blot, don't rub</h2><p>Press a clean white cloth on the spill right away and keep moving to a dry spot. Rubbing pushes the stain in and roughs up the fabric. Always test a stain remover somewhere hidden first.</p>
+<h2>3. Wash all the covers together</h2><p>If you wash one cushion at a time, that one ends up a different white. Do the whole set, follow the label, and put the covers back on slightly damp if the label allows it, so they stretch into place.</p>
+<h2>4. Give the favorite seat a throw</h2><p>Every family has one. A cotton throw or quilt over that cushion takes most of the mess and goes in the wash weekly.</p>
+<h2>5. Pick a warm white</h2><p>Ivory and oatmeal hide everyday life better than bright white, and they look softer in lamplight.</p>
+<h2>6. Make one rule</h2><p>One rule that everyone remembers is better than ten that nobody does. Try "markers stay at the table."</p>
+<h2>What if it still gets stained?</h2><p>Flip the cushion. Then wash the cover on the weekend. If a cover is past saving, check whether the brand sells replacements before you replace the sofa.</p>
+<p>Want more easy living room ideas? See <a href="/guides/small-living-room-ideas/">Small Living Room Ideas</a>.</p>""",
+["B0GS1CBJR1","B0H8XV2KJH"],None),
 ]

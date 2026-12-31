@@ -1008,3 +1008,44 @@ _dp("marlo-stone-table-lamp", "Living Room", "Table Lamps", "Pottery Barn Marlo 
 DUPES[-1]["img"] = "dupe-marble-column-table-lamp"; DUPES[-1]["checked"] = "December 2026"
 for _d in DUPES[-3:]:
     _d["cs"] = [(_d["cat"], _d["sub"])] + DUPE_ALSO.get(_d["slug"], [])
+
+_NEW = [
+dict(slug="pottery-barn-comfort-roll-arm-slipcovered-sofa-dupe",cat="Living Room",sub="Sofas",asin="B0GS1CBJR1",pb="PB Comfort Roll Arm Slipcovered Sofa",pb_price="$1,799 to $4,799",
+ title="Pottery Barn Comfort Roll Arm Slipcovered Sofa Dupe on Amazon",amazon="88 inch Slipcovered Down-Filled Sofa",
+ answer="A good Amazon look for less for the PB Comfort Roll Arm Slipcovered Sofa is this 88 inch slipcovered sofa. It has the same soft rolled arms, loose cushions and skirted slipcover that reaches the floor.",
+ rows=[("Arms","Soft rolled arms","Soft rolled arms"),("Base","Skirted slipcover","Skirted slipcover"),("Cushions","Two or more, depending on size","Three back and three seat cushions"),("Size","Seven sizes, 68 to 122 inches wide","88 inches wide"),("Price","$1,799 to $4,799","Check today's price")],
+ same=["Relaxed rolled arms","A tailored skirt that hides the legs","Loose, casual cushions"],
+ diff=["Pottery Barn offers many more fabrics and sizes","Three cushions, while Pottery Barn's standard sofa is shown with two","Pottery Barn lets you choose the cushion fill"],
+ tips=["Add one patterned pillow and stop there.","Put a soft, faded rug in front so the room does not feel all white.","Smooth and tuck the slipcover once a week. A few wrinkles are part of the look."],
+ faq=[("Is there a dupe for the Pottery Barn Comfort Roll Arm sofa?","This 88 inch slipcovered sofa has a similar rolled arm, loose cushions and a skirted base."),("What size is the Amazon sofa?","It is 88 inches wide, between Pottery Barn's 82 inch and 92 inch sizes."),("Can you wash a slipcovered sofa?","It depends on the cover. Check the care label on the listing before you wash anything.")],
+ alt="Ivory slipcovered sofa with rolled arms in a powder blue sunroom, with a sleepy tan dog on one cushion and a faded pink floral rug in front",img="dupe-slipcovered-roll-arm-sofa"),
+dict(slug="pottery-barn-remington-iron-round-chandelier-dupe",cat="Dining Room",sub="Chandeliers",asin="B0CLSY54SD",pb="Pottery Barn Remington Iron Round Chandelier",pb_price="$999 to $1,499",
+ title="Pottery Barn Remington Round Chandelier Dupe on Amazon",amazon="12-Light Black Wagon Wheel Chandelier",
+ answer="A good Amazon look for less for the Pottery Barn Remington Iron Round Chandelier is this 12-light black wagon wheel chandelier. It has the same open ring, candle-style lights and four long angled rods.",
+ rows=[("Shape","Single open ring","Single open ring"),("Lights","Candle style","12, candle style"),("Finish","Bronze","Black"),("Hanging style","Straight rod to the ceiling","Chain to the ceiling"),("Price","$999 to $1,499","Check today's price")],
+ same=["One slim, open ring","Candle-style lights around the edge","Four long rods that meet at the top"],
+ diff=["Black, while Pottery Barn's is bronze","Hangs from a chain and not a straight rod","Pottery Barn also makes a 60 inch size"],
+ tips=["Over a dining table, choose a chandelier about half to two-thirds as wide as the table.","Hang the bottom 30 to 36 inches above the table.","Use soft white bulbs on a dimmer if the fixture allows it."],
+ faq=[("Is there a dupe for the Pottery Barn Remington chandelier?","This 12-light black wagon wheel chandelier has a similar open ring, candle lights and angled rods."),("Is the Amazon chandelier bronze?","No. It is black. Pottery Barn's is finished in bronze."),("How high should a chandelier hang over a table?","About 30 to 36 inches from the tabletop to the bottom of the light, with an 8 foot ceiling.")],
+ alt="Black ring chandelier with twelve candle-style lights hanging from the whitewashed ceiling of a barn dining room with old pale beams and a round window",img="dupe-black-ring-chandelier"),
+dict(slug="pottery-barn-malibu-woven-coffee-table-dupe",cat="Living Room",sub="Coffee Tables",asin="B0DNCQQ4J8",pb="Pottery Barn Malibu Rectangular Woven Coffee Table",pb_price="$1,299 to $1,349",
+ title="Pottery Barn Malibu Woven Coffee Table Dupe on Amazon",amazon="Rattan and Mango Wood Coffee Table",
+ answer="A good Amazon look for less for the Pottery Barn Malibu Woven Coffee Table is this rattan and mango wood coffee table. It has the same wrapped rectangle shape, square legs and full lower shelf.",
+ rows=[("Shape","Rectangle with a lower shelf","Rectangle with a lower shelf"),("Material","Seagrass over mahogany and engineered wood","Rattan and mango wood"),("Color","Natural","Natural honey"),("Size","48 x 22 x 17 inches","Check the listing"),("Price","$1,299 to $1,349","Check today's price")],
+ same=["Fully wrapped, natural woven look","Square legs and clean lines","A full shelf for baskets and books"],
+ diff=["Rattan, while Pottery Barn's is seagrass","No glass top option shown","Color and weave will vary from piece to piece"],
+ tips=["Use a tray for drinks so they sit flat.","Fill the shelf with a stack of towels, games or two low baskets.","Pair it with white slipcovers and one bold stripe."],
+ faq=[("Is there a dupe for the Pottery Barn Malibu coffee table?","This rattan and mango wood coffee table has a similar wrapped shape, square legs and lower shelf."),("Is rattan the same as seagrass?","No. Rattan is a woody vine and seagrass is a softer grass. Both give you a natural woven look."),("Can a woven coffee table get wet?","Wipe spills right away and use coasters. Natural fibers can stain or warp if they stay damp.")],
+ alt="Woven rattan coffee table with a lower shelf holding striped towels, on a coral and white striped rug in a white beach house",img="dupe-woven-rattan-coffee-table"),
+dict(slug="pottery-barn-chris-loves-julia-coffee-table-dupe",cat="Living Room",sub="Coffee Tables",asin="B0HDRPY4N4",pb="Pottery Barn Chris Loves Julia Modern Traditional Coffee Table",pb_price="$899",
+ title="Chris Loves Julia Pottery Barn Coffee Table Dupe on Amazon",amazon="47 inch Farmhouse Coffee Table",
+ answer="A good Amazon look for less for the Chris Loves Julia Modern Traditional Coffee Table at Pottery Barn is this 47 inch farmhouse coffee table. It has the same traditional shape with turned legs, a drawer front and a full lower shelf.",
+ rows=[("Shape","Rectangle with a lower shelf","Rectangle with a lower shelf"),("Legs","Smooth turned legs","Beaded bobbin legs"),("Drawers","One wide drawer front","Two drawer fronts"),("Finish","Onyx or Light Roast","Warm medium brown"),("Size","50 x 26 x 18 inches","47 inches long"),("Price","$899","Check today's price")],
+ same=["Turned legs with small feet","Round knobs on a framed drawer front","A full lower shelf"],
+ diff=["The bobbin legs are beaded, while Pottery Barn's are smoother","No black finish shown in our picture","About 3 inches shorter"],
+ tips=["Let the legs show. Skip a skirted ottoman beside it.","Keep the shelf simple with one folded blanket or a low basket.","Put it on a pale, plain rug so the shape stands out."],
+ faq=[("Is there a dupe for the Chris Loves Julia Pottery Barn coffee table?","This 47 inch farmhouse coffee table has a similar traditional shape, turned legs, drawers and a lower shelf."),("What are bobbin legs?","They are turned legs shaped like a row of stacked beads or spools."),("Are the two tables the same size?","No. Pottery Barn's is 50 inches long and the Amazon table is 47 inches.")],
+ alt="Warm brown coffee table with bobbin turned legs, two drawers and a lower shelf holding a mustard blanket, in a plum painted library",img="dupe-bobbin-leg-coffee-table"),
+]
+for _d in _NEW:
+    _d.update(checked="December 2026",room=None,also=[]); _d["cs"]=[(_d["cat"],_d["sub"])]; DUPES.append(_d)
